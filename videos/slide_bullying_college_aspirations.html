@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Group Bullying and College Aspirations of Multicultural Adolescents - Presentation</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Lora:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Noto Sans KR', 'Inter', sans-serif;
+            background: #0a0a0a;
+            color: #fff;
+            overflow: hidden;
+            height: 100vh;
+            width: 100vw;
+        }
+
+        /* ── Slide Container ── */
+        .slide-container {
+            width: 100vw;
+            height: 100vh;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .slide {
+            position: absolute;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 5vh 8vw;
+            opacity: 0;
+            transform: translateX(60px);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+            pointer-events: none;
+        }
+
+        .slide.active {
+            opacity: 1;
+            transform: translateX(0);
+            pointer-events: auto;
+        }
+
+        /* ── Slide 1: Title ── */
+        .slide-title {
+            background: linear-gradient(135deg, #1a2332 0%, #2c3e6b 50%, #1a2332 100%);
+            text-align: center;
+            justify-content: center;
+            align-items: center;
+        }
+        .slide-title .top-label {
+            font-size: 1rem;
+            letter-spacing: 0.3em;
+            text-transform: uppercase;
+            color: rgba(255,255,255,0.5);
+            margin-bottom: 2rem;
+            font-weight: 400;
+        }
+        .slide-title h1 {
+            font-family: 'Lora', serif;
+            font-size: 2.8rem;
+            font-weight: 600;
+            line-height: 1.35;
+            max-width: 900px;
+            margin: 0 auto 2rem;
+            letter-spacing: -0.02em;
+        }
+        .slide-title .authors {
+            font-size: 1.15rem;
+            color: rgba(255,255,255,0.8);
+            margin-bottom: 0.5rem;
+            font-weight: 400;
+        }
+        .slide-title .journal {
+            font-size: 0.95rem;
+            color: rgba(255,255,255,0.5);
+            font-style: italic;
+        }
+        .slide-title .accent-line {
+            width: 80px;
+            height: 3px;
+            background: #5b8abf;
+            margin: 2rem auto 0;
+            border-radius: 2px;
+        }
+
+        /* ── Slide 2: Research Question ── */
+        .slide-question {
+            background: linear-gradient(160deg, #0f1923 0%, #1a2332 100%);
+        }
+        .slide-question .section-label {
+            font-size: 0.85rem;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: #5b8abf;
+            margin-bottom: 1.5rem;
+            font-weight: 500;
+        }
+        .slide-question h2 {
+            font-family: 'Lora', serif;
+            font-size: 2.2rem;
+            font-weight: 600;
+            line-height: 1.4;
+            margin-bottom: 2.5rem;
+            max-width: 850px;
+        }
+        .question-cards {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+            max-width: 900px;
+        }
+        .q-card {
+            background: rgba(255,255,255,0.05);
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 12px;
+            padding: 1.8rem;
+        }
+        .q-card .q-icon {
+            font-size: 2rem;
+            margin-bottom: 0.8rem;
+        }
+        .q-card h4 {
+            font-size: 1rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            color: #8bb8e0;
+        }
+        .q-card p {
+            font-size: 0.88rem;
+            color: rgba(255,255,255,0.65);
+            line-height: 1.6;
+        }
+
+        /* ── Slide 3: Background ── */
+        .slide-background {
+            background: linear-gradient(160deg, #0f1923 0%, #1a2332 100%);
+        }
+        .slide-background .section-label {
+            font-size: 0.85rem;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: #5b8abf;
+            margin-bottom: 1.5rem;
+            font-weight: 500;
+        }
+        .slide-background h2 {
+            font-family: 'Lora', serif;
+            font-size: 2rem;
+            font-weight: 600;
+            margin-bottom: 2rem;
+        }
+        .timeline-visual {
+            display: flex;
+            align-items: center;
+            gap: 0;
+            max-width: 900px;
+            margin-bottom: 2rem;
+        }
+        .tv-item {
+            flex: 1;
+            text-align: center;
+            position: relative;
+            padding: 1.2rem 1rem;
+        }
+        .tv-item::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            right: 0;
+            width: 0;
+            height: 0;
+            border-top: 10px solid transparent;
+            border-bottom: 10px solid transparent;
+            border-left: 10px solid rgba(255,255,255,0.15);
+            transform: translateY(-50%);
+        }
+        .tv-item:last-child::after { display: none; }
+        .tv-item .tv-year {
+            font-size: 0.82rem;
+            color: #5b8abf;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+        .tv-item .tv-label {
+            font-size: 0.92rem;
+            color: rgba(255,255,255,0.8);
+            font-weight: 500;
+        }
+        .tv-item .tv-desc {
+            font-size: 0.78rem;
+            color: rgba(255,255,255,0.45);
+            margin-top: 0.3rem;
+        }
+        .bg-point {
+            background: rgba(91,138,191,0.1);
+            border-left: 3px solid #5b8abf;
+            padding: 1.2rem 1.5rem;
+            border-radius: 0 8px 8px 0;
+            max-width: 900px;
+            font-size: 0.95rem;
+            line-height: 1.7;
+            color: rgba(255,255,255,0.75);
+        }
+
+        /* ── Slide 4: Methodology ── */
+        .slide-method {
+            background: linear-gradient(160deg, #0f1923 0%, #1a2332 100%);
+        }
+        .slide-method .section-label {
+            font-size: 0.85rem;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: #5b8abf;
+            margin-bottom: 1.5rem;
+            font-weight: 500;
+        }
+        .slide-method h2 {
+            font-family: 'Lora', serif;
+            font-size: 2rem;
+            font-weight: 600;
+            margin-bottom: 2rem;
+        }
+        .method-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+            max-width: 900px;
+        }
+        .method-box {
+            background: rgba(255,255,255,0.04);
+            border: 1px solid rgba(255,255,255,0.08);
+            border-radius: 12px;
+            padding: 1.8rem;
+        }
+        .method-box h4 {
+            font-size: 0.82rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: #5b8abf;
+            margin-bottom: 1rem;
+        }
+        .method-box p {
+            font-size: 0.92rem;
+            color: rgba(255,255,255,0.7);
+            line-height: 1.65;
+        }
+        .method-box .highlight {
+            color: #8bb8e0;
+            font-weight: 600;
+        }
+
+        /* ── Slide 5: Findings ── */
+        .slide-findings {
+            background: linear-gradient(160deg, #0f1923 0%, #1a2332 100%);
+        }
+        .slide-findings .section-label {
+            font-size: 0.85rem;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: #5b8abf;
+            margin-bottom: 1.5rem;
+            font-weight: 500;
+        }
+        .slide-findings h2 {
+            font-family: 'Lora', serif;
+            font-size: 2rem;
+            font-weight: 600;
+            margin-bottom: 2rem;
+        }
+        .finding-items {
+            max-width: 900px;
+        }
+        .finding-item {
+            display: flex;
+            gap: 1.5rem;
+            margin-bottom: 1.5rem;
+            align-items: flex-start;
+        }
+        .finding-num {
+            width: 48px;
+            height: 48px;
+            min-width: 48px;
+            border-radius: 50%;
+            background: rgba(91,138,191,0.15);
+            border: 2px solid #5b8abf;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: #5b8abf;
+        }
+        .finding-text h4 {
+            font-size: 1.05rem;
+            font-weight: 600;
+            margin-bottom: 0.4rem;
+            color: #e8f0f8;
+        }
+        .finding-text p {
+            font-size: 0.88rem;
+            color: rgba(255,255,255,0.6);
+            line-height: 1.6;
+        }
+
+        /* ── Slide 6: Implications ── */
+        .slide-implications {
+            background: linear-gradient(160deg, #0f1923 0%, #1a2332 100%);
+        }
+        .slide-implications .section-label {
+            font-size: 0.85rem;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: #5b8abf;
+            margin-bottom: 1.5rem;
+            font-weight: 500;
+        }
+        .slide-implications h2 {
+            font-family: 'Lora', serif;
+            font-size: 2rem;
+            font-weight: 600;
+            margin-bottom: 2rem;
+        }
+        .impl-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 1.5rem;
+            max-width: 900px;
+        }
+        .impl-card {
+            background: rgba(255,255,255,0.04);
+            border: 1px solid rgba(255,255,255,0.08);
+            border-radius: 12px;
+            padding: 1.8rem;
+            text-align: center;
+        }
+        .impl-card .impl-icon {
+            font-size: 2.2rem;
+            margin-bottom: 1rem;
+        }
+        .impl-card h4 {
+            font-size: 0.95rem;
+            font-weight: 600;
+            margin-bottom: 0.6rem;
+            color: #8bb8e0;
+        }
+        .impl-card p {
+            font-size: 0.82rem;
+            color: rgba(255,255,255,0.55);
+            line-height: 1.55;
+        }
+
+        /* ── Slide 7: Closing ── */
+        .slide-closing {
+            background: linear-gradient(135deg, #1a2332 0%, #2c3e6b 50%, #1a2332 100%);
+            text-align: center;
+            align-items: center;
+        }
+        .slide-closing h2 {
+            font-family: 'Lora', serif;
+            font-size: 2.2rem;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+        }
+        .slide-closing .closing-info {
+            font-size: 1rem;
+            color: rgba(255,255,255,0.6);
+            line-height: 2;
+        }
+        .slide-closing .closing-info a {
+            color: #8bb8e0;
+            text-decoration: none;
+        }
+        .slide-closing .accent-line {
+            width: 80px;
+            height: 3px;
+            background: #5b8abf;
+            margin: 2rem auto 0;
+            border-radius: 2px;
+        }
+
+        /* ── Navigation ── */
+        .nav-bar {
+            position: fixed;
+            bottom: 2rem;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            background: rgba(0,0,0,0.6);
+            backdrop-filter: blur(10px);
+            padding: 0.6rem 1.5rem;
+            border-radius: 30px;
+            border: 1px solid rgba(255,255,255,0.1);
+            z-index: 100;
+        }
+        .nav-btn {
+            background: none;
+            border: none;
+            color: rgba(255,255,255,0.7);
+            font-size: 1.2rem;
+            cursor: pointer;
+            padding: 0.3rem 0.6rem;
+            transition: color 0.2s;
+        }
+        .nav-btn:hover { color: #fff; }
+        .nav-dots {
+            display: flex;
+            gap: 0.5rem;
+        }
+        .nav-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.2);
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        .nav-dot.active {
+            background: #5b8abf;
+            width: 24px;
+            border-radius: 4px;
+        }
+        .slide-counter {
+            font-size: 0.78rem;
+            color: rgba(255,255,255,0.4);
+            font-weight: 500;
+            min-width: 40px;
+            text-align: center;
+        }
+
+        /* ── Footer branding ── */
+        .brand-footer {
+            position: fixed;
+            bottom: 5rem;
+            right: 3rem;
+            font-size: 0.72rem;
+            color: rgba(255,255,255,0.2);
+            letter-spacing: 0.05em;
+            z-index: 50;
+        }
+    </style>
+</head>
+<body>
+
+<div class="slide-container">
+
+    <!-- Slide 1: Title -->
+    <div class="slide slide-title active" data-index="0">
+        <div class="top-label">Research Presentation</div>
+        <h1>The Effect of Multicultural Adolescents&rsquo; Experiences of Group Bullying on Aspirations for College Enrollment: An Instrumental Variable Estimation Using National Identity</h1>
+        <div class="authors">Sehwang Park and Jungtaek Lee</div>
+        <div class="journal">Journal of Social Research (한국사회), 2026, Vol. 27(2), pp. 171&ndash;212 &middot; KCI</div>
+        <div class="accent-line"></div>
+    </div>
+
+    <!-- Slide 2: Research Question -->
+    <div class="slide slide-question" data-index="1">
+        <div class="section-label">Research Question</div>
+        <h2>집단 괴롭힘 경험은 다문화 청소년의<br>대학 진학 희망을 낮추는가?</h2>
+        <div class="question-cards">
+            <div class="q-card">
+                <div class="q-icon">&#x1F393;</div>
+                <h4>장기적 교육 포부</h4>
+                <p>괴롭힘의 영향이 단기적인 학교 적응을 넘어 대학 진학이라는 장기적 교육 목표에까지 이어지는가?</p>
+            </div>
+            <div class="q-card">
+                <div class="q-icon">&#x1F50D;</div>
+                <h4>인과적 효과</h4>
+                <p>누락변수와 역인과관계로 인한 내생성을 고려해도 부정적 영향이 유지되는가?</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 3: Background -->
+    <div class="slide slide-background" data-index="2">
+        <div class="section-label">Background</div>
+        <h2>연구 배경</h2>
+        <div class="timeline-visual">
+            <div class="tv-item">
+                <div class="tv-year">경험</div>
+                <div class="tv-label">집단 괴롭힘 피해</div>
+                <div class="tv-desc">표본 관측치의 11.99%</div>
+            </div>
+            <div class="tv-item">
+                <div class="tv-year">경로</div>
+                <div class="tv-label">소속감&middot;성공 기대 약화</div>
+                <div class="tv-desc">참여-동일시 모형, 기대-가치이론</div>
+            </div>
+            <div class="tv-item">
+                <div class="tv-year">결과</div>
+                <div class="tv-label">대학 진학 희망</div>
+                <div class="tv-desc">표본 관측치의 71.97%가 희망</div>
+            </div>
+        </div>
+        <div class="bg-point">
+            <strong>핵심 관점:</strong> 다문화 청소년은 정체성을 형성하는 과정에서 집단 괴롭힘과 같은 스트레스 요인에 노출될 가능성이 높습니다.<br>
+            이 연구는 괴롭힘 경험이 <strong>대학 진학 희망</strong>이라는 미래지향적 교육 포부에 미치는 영향을 분석합니다.
+        </div>
+    </div>
+
+    <!-- Slide 4: Methodology -->
+    <div class="slide slide-method" data-index="3">
+        <div class="section-label">Methodology</div>
+        <h2>연구 방법</h2>
+        <div class="method-grid">
+            <div class="method-box">
+                <h4>Data</h4>
+                <p>
+                    <span class="highlight">다문화청소년패널조사 2기(MAPS 2기)</span><br>
+                    2019&ndash;2024년, 다문화 청소년 2,270명 (관측치 11,815개)
+                </p>
+            </div>
+            <div class="method-box">
+                <h4>Variables</h4>
+                <p>
+                    <span class="highlight">집단 괴롭힘 경험 여부</span>가 <span class="highlight">대학 진학 희망 여부</span>에 미치는 영향을 추정
+                </p>
+            </div>
+            <div class="method-box">
+                <h4>Identification</h4>
+                <p>
+                    <span class="highlight">국가정체성</span>을 도구변수로 활용한 <span class="highlight">패널 고정효과 2단계 최소제곱법(FE-2SLS)</span>
+                </p>
+            </div>
+            <div class="method-box">
+                <h4>Robustness</h4>
+                <p>
+                    희망직업&middot;정서적 변수 추가 통제, 배제제약을 완화한 <span class="highlight">콘리(Conley) 민감도 분석</span>
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 5: Key Findings -->
+    <div class="slide slide-findings" data-index="4">
+        <div class="section-label">Key Findings</div>
+        <h2>주요 발견</h2>
+        <div class="finding-items">
+            <div class="finding-item">
+                <div class="finding-num">1</div>
+                <div class="finding-text">
+                    <h4>대학 진학 희망 7.46%p 감소 (고정효과 모형)</h4>
+                    <p>도구변수를 쓰지 않은 고정효과 모형에서 괴롭힘 경험은 대학 진학 희망 확률을 7.46%p 낮췄습니다 (무작위효과 모형 8.81%p).</p>
+                </div>
+            </div>
+            <div class="finding-item">
+                <div class="finding-num">2</div>
+                <div class="finding-text">
+                    <h4>도구변수 추정에서 더 큰 부정적 효과</h4>
+                    <p>FE-2SLS 계수는 &minus;1.685(표준오차 0.553)로 절댓값이 더 컸습니다. 이는 특정 집단의 국소적 효과(LATE)이며 추정의 불확실성이 커, 크기 해석에는 주의가 필요합니다.</p>
+                </div>
+            </div>
+            <div class="finding-item">
+                <div class="finding-num">3</div>
+                <div class="finding-text">
+                    <h4>일관된 부정적 방향</h4>
+                    <p>1단계 F값은 14.72였으며, 국가정체성의 직접효과를 축약형 효과의 약 53%까지 허용해도 5% 수준의 유의성이 유지되었습니다.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 6: Implications -->
+    <div class="slide slide-implications" data-index="5">
+        <div class="section-label">Implications</div>
+        <h2>시사점</h2>
+        <div class="impl-grid">
+            <div class="impl-card">
+                <div class="impl-icon">&#x1F3EB;</div>
+                <h4>학교의 조기 개입</h4>
+                <p>피해의 조기 발견과 함께 소속감&middot;진학 희망의 약화를 점검하여 상담, 진로, 학업 지원으로 연계</p>
+            </div>
+            <div class="impl-card">
+                <div class="impl-icon">&#x1F91D;</div>
+                <h4>통합적 정책 설계</h4>
+                <p>학업&middot;언어 지원뿐 아니라 괴롭힘과 차별의 예방, 사회적 소속감 강화를 포괄하는 지원이 필요</p>
+            </div>
+            <div class="impl-card">
+                <div class="impl-icon">&#x1F4CA;</div>
+                <h4>학술적 기여</h4>
+                <p>괴롭힘의 영향을 단기적 학교 적응을 넘어 장기적 교육 포부의 문제로 확장하여 분석</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 7: Closing -->
+    <div class="slide slide-closing" data-index="6">
+        <h2>Thank You</h2>
+        <div class="closing-info">
+            Sehwang Park and Jungtaek Lee<br>
+            <em>Journal of Social Research (한국사회)</em>, 2026, Vol. 27(2), pp. 171&ndash;212<br><br>
+            Department of Economics, Dongguk University<br>
+            jungtaeklee@dongguk.edu<br>
+            <a href="https://jl422394.github.io/">jl422394.github.io</a>
+        </div>
+        <div class="accent-line"></div>
+    </div>
+
+</div>
+
+<!-- Navigation -->
+<div class="nav-bar">
+    <button class="nav-btn" id="prevBtn">&#9664;</button>
+    <div class="nav-dots" id="navDots"></div>
+    <button class="nav-btn" id="nextBtn">&#9654;</button>
+    <div class="slide-counter" id="slideCounter">1 / 7</div>
+</div>
+
+<div class="brand-footer">Jungtaek Lee &middot; Dongguk University</div>
+
+<script>
+    const slides = document.querySelectorAll('.slide');
+    const navDots = document.getElementById('navDots');
+    const slideCounter = document.getElementById('slideCounter');
+    let current = 0;
+
+    // Create dots
+    slides.forEach((_, i) => {
+        const dot = document.createElement('div');
+        dot.className = 'nav-dot' + (i === 0 ? ' active' : '');
+        dot.addEventListener('click', () => goTo(i));
+        navDots.appendChild(dot);
+    });
+
+    function goTo(index) {
+        if (index < 0 || index >= slides.length) return;
+        slides[current].classList.remove('active');
+        navDots.children[current].classList.remove('active');
+        current = index;
+        slides[current].classList.add('active');
+        navDots.children[current].classList.add('active');
+        slideCounter.textContent = `${current + 1} / ${slides.length}`;
+    }
+
+    document.getElementById('prevBtn').addEventListener('click', () => goTo(current - 1));
+    document.getElementById('nextBtn').addEventListener('click', () => goTo(current + 1));
+
+    // Keyboard navigation
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'ArrowRight' || e.key === ' ') { e.preventDefault(); goTo(current + 1); }
+        if (e.key === 'ArrowLeft') { e.preventDefault(); goTo(current - 1); }
+    });
+</script>
+
+</body>
+</html>
