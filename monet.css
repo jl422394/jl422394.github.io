@@ -247,6 +247,7 @@ button.copy{font-size:.86rem;padding:5px 16px}
 
 /* 진행 중인 연구 위 삽화 */
 .desk{display:block;width:100%;height:auto;margin:72px 0 0}.desk+h3{margin-top:36px}
+@media(min-width:1130px){.desk{width:calc(100% + 260px);max-width:none;margin-left:-260px}}
 .map.photo-divider{margin-top:0}
 #publications{padding-bottom:70px}
 @media(max-width:800px){.desk{margin-top:52px}}
