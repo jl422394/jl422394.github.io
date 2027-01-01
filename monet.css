@@ -207,3 +207,32 @@ button.copy{font-size:.86rem;padding:5px 16px}
 .long :is(th,td){padding:10px 12px 10px 0;text-align:right;border-bottom:1px solid var(--line);font-weight:400;white-space:nowrap}.long :is(th,td):first-child{text-align:left;color:var(--ink)}.long thead th{border-top:2px solid #0f6590;border-bottom:1px solid #0f6590;font-size:.84rem;color:var(--soft)}
 .long .src{margin-top:26px;overflow-wrap:anywhere}
 @media(max-width:800px){.fig{margin-left:-20px;margin-right:-20px;padding:20px 20px 16px}.fig .r{grid-template-columns:84px 1fr 58px;gap:10px;font-size:.84rem}.long table{font-size:.86rem}.long :is(th,td){padding-right:14px}}
+
+/* 국문 제목을 앞에, 영문은 아래 작게 */
+.pub-title.ko,.picked .pub-title.ko{font-size:1.1rem;color:var(--ink)}
+.en-title{font-size:1rem;line-height:1.45;color:var(--soft);margin:3px 0 2px}
+.working-paper .pub-title.ko{font-size:1.14rem}.wpn{font-size:.9rem;color:var(--soft);margin:-4px 0 14px}
+.wp-sum{font-size:.96rem;line-height:1.8;max-width:760px;margin-top:8px}.working-paper{scroll-margin-top:84px}
+
+/* 연구 지도: 갈래마다 한 줄, 지난 연구에서 앞으로의 관심까지 */
+.photo-divider.map{display:block;position:relative;aspect-ratio:auto;height:auto;color:var(--ink);padding:84px max(24px,calc(50% - 516px)) 190px;background:linear-gradient(rgb(219,230,222),rgb(230,238,233) 240px,rgb(230,238,233) calc(100% - 300px),rgb(46,80,80))}
+.map h2{margin-bottom:8px}.map-lead{max-width:640px;font-size:1.02rem;line-height:1.8;margin-bottom:34px}
+.mg{display:grid;grid-template-columns:190px repeat(3,1fr) 1.12fr 1fr;font-family:'Noto Serif KR',serif}
+.mh{font-size:.84rem;color:#47605f;padding-bottom:10px}
+.mr{border-top:1px solid #bfd0c8;padding:22px 0 20px}
+.mn{padding-right:22px}.mn h3{font-size:1.08rem;line-height:1.4;color:var(--ink);border:0;margin:0 0 5px;padding:0}.mn p{font-size:.84rem;line-height:1.6;color:#47605f;word-break:keep-all}
+.mc{position:relative;padding:26px 16px 0 0}.mc>b{display:none}
+.mc::before{content:'';position:absolute;left:0;right:0;top:9px;height:2px;background:#0f6590}
+.mc.c3::before{height:0;border-top:1px solid #0f6590}.mc.c4::before{height:0;background:none;border-top:2px dotted #0f6590}
+.mc:not(.no)::after,.map-key i{content:'';position:absolute;left:0;top:4px;width:12px;height:12px;border-radius:50%;background:#0f6590}
+.mc.c3:not(.no)::after,.map-key .w{background:#e6eee9;border:2px solid #0f6590}.mc.c4::after,.map-key .f{background:#e6eee9!important;border:2px dotted #0f6590}
+.mc ul{list-style:none;margin:0;padding:0}.mc li{font-size:.88rem;line-height:1.5;margin-bottom:8px;word-break:keep-all}.mc small{color:#47605f;font-size:.76rem;white-space:nowrap}
+.mc a{color:var(--ink);text-decoration:none}.mc a:hover{color:#0f6590;text-decoration:underline;text-underline-offset:4px}.c4 li{color:#0b4f73;font-weight:600}
+.map-key{border-top:1px solid #bfd0c8;padding-top:14px;font-size:.84rem;color:#3c5453}.map-key i{position:static;display:inline-block;vertical-align:-1px;margin:0 6px 0 14px}.map-key i:first-child{margin-left:0}
+@media(max-width:800px){.photo-divider.map{padding:56px 24px 150px}.mh{display:none}.mg{display:block}.mr{padding:22px 0 12px}.mn{padding:0 0 12px}
+.mc,.mc.c4{padding:0 0 10px 26px}.mc.no{display:none}.mc>b{display:block;font-size:.78rem;font-weight:400;color:#47605f;line-height:1.5}
+.mc::before,.mc.c3::before,.mc.c4::before{left:5px;right:auto;top:8px;bottom:-8px;width:0;height:auto;background:none;border:0;border-left:2px solid #0f6590}.mc.c3::before{border-left-width:1px}.mc.c4::before{display:none}.mc li{font-size:.95rem;margin-bottom:5px}}
+.photo-divider.map{padding-bottom:300px;background:linear-gradient(rgb(219,230,222),rgb(230,238,233) 240px,rgb(230,238,233) calc(100% - 250px),rgb(46,80,80))}
+.mc::after,.map-key i{box-sizing:border-box}.mc.pre::before{display:none}.map h2,#conference{scroll-margin-top:84px}#map{scroll-margin-top:0}
+.wp-status{font-size:.8rem;color:#0f6590;margin-left:10px}
+@media(max-width:800px){.mg.mh{display:none}.photo-divider.map{padding-bottom:230px;background:linear-gradient(rgb(219,230,222),rgb(230,238,233) 240px,rgb(230,238,233) calc(100% - 190px),rgb(46,80,80))}}

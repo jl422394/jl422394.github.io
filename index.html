@@ -14,7 +14,7 @@
     <link rel="canonical" href="https://jl422394.github.io/">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Serif+KR:wght@400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="monet.css?v=7">
+    <link rel="stylesheet" href="monet.css?v=8">
 </head>
 <body>
 
@@ -98,16 +98,17 @@
 <!-- Publications -->
 <section id="publications">
     <h2>Research</h2>
-    <nav class="jump" aria-label="Research 바로가기"><a href="#ssci">국제 학술지 <b>10</b></a><a href="#kci">국내 학술지 <b>9</b></a><a href="#kiri">보험연구원 보고서</a><a href="#wp">Working Papers</a></nav>
+    <nav class="jump" aria-label="Research 바로가기"><a href="#ssci">국제 학술지 <b>10</b></a><a href="#kci">국내 학술지 <b>9</b></a><a href="#kiri">보험연구원 보고서</a><a href="#wp">진행 중인 연구 <b>9</b></a><a href="#map">연구 지도</a></nav>
     <div class="section-line"></div>
 
     <!-- SSCI/SCI -->
     <div class="pub-category">
-        <h3 id="ssci">Peer-Reviewed Journals (SSCI/SCI/Scopus) <span>10 papers</span></h3>
+        <h3 id="ssci" lang="ko">국제 학술지 (SSCI/SCI/Scopus) <span>10편</span></h3>
 
         <div class="pub-item picked" id="basic_pension_isolation">
             <button type="button" class="pick" lang="ko" data-for="basic_pension_isolation-n">기초연금 받은 노인, 외로움·우울 덜었다</button>
-            <div class="pub-title">Does the Basic Pension Reduce Social Isolation Among Older Adults? Empirical Evidence from South Korea&ensp;<span class="tr" lang="ko">기초연금은 노인의 사회적 고립을 줄이는가? 한국의 실증 근거</span></div>
+            <div class="pub-title ko" lang="ko">기초연금은 노인의 사회적 고립을 줄이는가? 한국의 실증 근거</div>
+            <div class="en-title">Does the Basic Pension Reduce Social Isolation Among Older Adults? Empirical Evidence from South Korea</div>
             <div class="pub-authors"><span class="me">Jungtaek Lee</span></div>
             <div class="pub-journal">Economics &amp; Human Biology, 2026, Vol. 62, 101630 <span class="badge badge-ssci">SSCI</span></div>
             <div class="more" lang="ko">
@@ -117,20 +118,23 @@
             </div>
         </div>
 
-        <div class="pub-item" id="remote_work_union">
-            <div class="pub-title">Remote Work and the Bargaining Power of Union Workers Before and After COVID-19&ensp;<span class="tr" lang="ko">코로나19 전후 재택근무와 노조원의 교섭력</span></div>
+        <div class="pub-item picked" id="remote_work_union">
+            <button type="button" class="pick" lang="ko" data-for="remote_work_union-n">코로나 뒤 노조원, 비노조원보다 재택근무 덜 했다</button>
+            <div class="pub-title ko" lang="ko">코로나19 전후 재택근무와 노조원의 교섭력</div>
+            <div class="en-title">Remote Work and the Bargaining Power of Union Workers Before and After COVID-19</div>
             <div class="pub-authors">Min Sun Park and <span class="me">Jungtaek Lee</span></div>
             <div class="pub-journal">Applied Economics Letters, 2026, Vol. 33(21), pp. 4370&ndash;4378 <span class="badge badge-ssci">SSCI</span></div>
             <div class="more" lang="ko">
                 <button type="button" class="tab" aria-expanded="false" aria-controls="remote_work_union-s">요약본</button><button type="button" class="tab" aria-expanded="false" aria-controls="remote_work_union-n">기사용</button>
                 <div class="panel" id="remote_work_union-s" hidden><dl><dt>질문</dt><dd>코로나19 전후로 노동조합원과 비조합원의 재택근무는 어떻게 달라졌는지, 그 차이가 노조의 교섭력과 관련되는지 살핀다.</dd><dt>자료와 방법</dt><dd>2002~2022년 미국 종합사회조사(GSS)의 18~65세 취업자를 대상으로 조합원과 비조합원의 팬데믹 전후 변화를 비교했다(이중차분·사건연구). 재택근무는 주 2회 이상 집에서 일한 경우로 정의하고, 이유를 살피는 데는 미국 인구동향조사(CPS)를 보조로 썼다.</dd><dt>결과</dt><dd>팬데믹 이후 조합원은 비조합원에 비해 재택근무를 할 가능성이 16.2~22.5%p 낮아졌다. 이 차이는 주로 사무직에서 나타났고, 생산직에서는 작거나 통계적으로 약했다.</dd><dt>유의점</dt><dd>더 나은 고용 보호와 안전한 일터 때문에 조합원이 재택근무에 덜 의존했다는 설명은 시사적 증거 수준이다. 팬데믹 이후의 조합원 표본은 120명으로 작다.</dd></dl></div>
-                <div class="panel news" id="remote_work_union-n" hidden><div class="text"><h4>코로나 뒤 노조원, 비노조원보다 재택근무 덜 했다</h4><p class="lead">코로나19 이후 미국에서 노동조합원은 비조합원보다 재택근무를 덜 한 것으로 나타났다. 특히 사무직에서 차이가 컸다.</p><p>조사 대상 가운데 비조합원의 재택근무 비율은 코로나 전 15%에서 이후 28%로 올랐다. 반면 조합원은 16%에서 13%로 낮아졌다. 여기서 재택근무는 일주일에 두 번 이상 집에서 일한 경우다.</p><p>연구진은 2002~2022년 미국의 사회조사 자료를 분석했다. 두 집단의 코로나 전후 변화를 비교했다. 여러 조건을 함께 고려해도 조합원의 재택근무 가능성은 비조합원에 비해 16.2~22.5%포인트 낮아졌다.</p><p>연구진은 조합원이 고용 보호와 안전한 작업환경을 더 누려 재택에 덜 기댔을 수 있다고 봤다. 재택근무가 늘 좋은 조건을 뜻하지는 않을 수 있다는 의미다.</p><p>다만 이런 이유는 아직 확정된 것이 아니다. 코로나 이후 조사에 포함된 조합원 수가 적다는 점도 감안해야 한다.</p><p class="src">원 논문: Min Sun Park and Jungtaek Lee, Remote Work and the Bargaining Power of Union Workers Before and After COVID-19, Applied Economics Letters, 2026, Vol. 33(21), pp. 4370–4378</p></div></div>
+                <div class="panel news" id="remote_work_union-n" hidden><div class="text long"><h4>코로나 뒤 노조원, 비노조원보다 재택근무 덜 했다</h4><p class="lead">코로나19 이후 미국에서 노동조합원은 비조합원보다 재택근무를 덜 한 것으로 나타났다. 특히 사무직에서 차이가 컸다.</p><dl class="facts"><div><dt>자료</dt><dd>미국 종합사회조사(GSS) 2002~2022년</dd></div><div><dt>대상</dt><dd>18~65세 취업자, 관측치 4,863개</dd></div><div><dt>비교</dt><dd>조합원과 비조합원의 코로나 전후 변화</dd></div></dl><h5>비조합원은 늘고 조합원은 줄어</h5><p>재택근무 비율은 비조합원이 코로나 전 15%에서 이후 28%로 올랐고, 조합원은 16%에서 13%로 낮아졌다. 여러 조건을 고려하면 조합원의 재택근무 가능성은 비조합원과 견줘 16.2~22.5%포인트 낮아졌다.</p><figure class="fig"><figcaption>조합원의 재택근무는 사무직에서 가장 크게 낮아졌다<small>비조합원과 견준 코로나 이후 재택근무 가능성의 변화, %포인트</small></figcaption><div class="r"><span>전체</span><div class="t"><i class="g" style="left:16.67%"></i><i class="g" style="left:50.00%"></i><i class="g z" style="left:83.33%"></i><i class="c" style="left:43.59%;width:25.48%"></i><i class="d" style="left:56.33%"></i></div><b>−16.2%p</b></div><div class="r"><span>생산직</span><div class="t"><i class="g" style="left:16.67%"></i><i class="g" style="left:50.00%"></i><i class="g z" style="left:83.33%"></i><i class="c" style="left:60.62%;width:28.09%"></i><i class="d o" style="left:74.67%"></i></div><b>−5.2%p</b></div><div class="r"><span>사무직</span><div class="t"><i class="g" style="left:16.67%"></i><i class="g" style="left:50.00%"></i><i class="g z" style="left:83.33%"></i><i class="c" style="left:16.35%;width:50.96%"></i><i class="d" style="left:41.83%"></i></div><b>−24.9%p</b></div><div class="r ax"><span></span><div class="t"><em style="left:16.67%">−40</em><em style="left:50.00%">−20</em><em style="left:83.33%">0</em></div><b></b></div><p class="fn">가로선은 95% 신뢰구간(논문의 표준오차로 계산). 빈 점은 5% 수준에서 유의하지 않은 값이다.<br>자료: 최종 원고 표 1 (1)·(3)·(5)열 · <a href="figures/remote_work_union.png">그림 파일</a></p></figure><h5>사무직에서 차이 커</h5><p>사무직 조합원은 사무직 비조합원보다 24.9~32.0%포인트 낮아졌다. 생산직의 차이는 5.2~9.3%포인트로 작고 통계적으로도 약했다.</p><h5>무엇을 뜻하나</h5><p>연구진은 조합원이 고용 보호와 안전한 일터를 더 누려 재택근무에 덜 기댔을 수 있다고 봤다. 유급휴가를 받은 사무직을 보면 조합원의 재택근무 가능성이 15%포인트 낮았는데, 이 설명과 맞는 결과다.</p><h5>주의할 점</h5><p>코로나 이후 조사에 포함된 조합원이 적다. 노조의 보호 때문이라는 설명은 확정된 것이 아니라 자료와 부합하는 해석이다.</p><div class="tw"><table><caption>주요 수치</caption><thead><tr><th scope="col">집단</th><th scope="col">기본 분석</th><th scope="col">표준오차</th><th scope="col">통제변수 추가</th><th scope="col">표준오차</th><th scope="col">원문</th></tr></thead><tbody><tr><th scope="row">전체</th><td>−16.2%포인트</td><td>3.9</td><td>−22.5%포인트</td><td>3.7</td><td>표 1</td></tr><tr><th scope="row">생산직</th><td>−5.2%포인트</td><td>4.3</td><td>−9.3%포인트</td><td>4.3</td><td>표 1</td></tr><tr><th scope="row">사무직</th><td>−24.9%포인트</td><td>7.8</td><td>−32.0%포인트</td><td>6.8</td><td>표 1</td></tr></tbody></table></div><p class="fn">재택근무는 일주일에 두 번 이상 집에서 일한 경우다. 통제변수 추가는 혼인 상태와 어린 자녀 유무를 더한 분석이다. 학술지에 낸 최종 원고의 표 번호이며, 전체 수치는 출판본 초록과 같다.</p><p class="src">원 논문: Min Sun Park and Jungtaek Lee, Remote Work and the Bargaining Power of Union Workers Before and After COVID-19, Applied Economics Letters, 2026, Vol. 33(21), pp. 4370–4378<br>이 글 주소: https://jl422394.github.io/#remote_work_union</p></div></div>
             </div>
         </div>
 
         <div class="pub-item picked" id="remote_work_distress">
             <button type="button" class="pick" lang="ko" data-for="remote_work_distress-n">코로나 때 재택근무, 심리적 고통 증가와 관련</button>
-            <div class="pub-title">Remote Work and Psychological Distress: Evidence from the Understanding America Study Dataset&ensp;<span class="tr" lang="ko">재택근무와 심리적 고통: 미국 성인 패널조사(UAS) 자료를 이용한 분석</span></div>
+            <div class="pub-title ko" lang="ko">재택근무와 심리적 고통: 미국 성인 패널조사(UAS) 자료를 이용한 분석</div>
+            <div class="en-title">Remote Work and Psychological Distress: Evidence from the Understanding America Study Dataset</div>
             <div class="pub-authors">Jaehee Jong and <span class="me">Jungtaek Lee</span></div>
             <div class="pub-journal">International Journal of Organization Theory &amp; Behavior, 2024, Vol. 27(4), pp. 359&ndash;378 <span class="badge badge-scopus">Scopus</span></div>
             <div class="more" lang="ko">
@@ -140,20 +144,23 @@
             </div>
         </div>
 
-        <div class="pub-item" id="social_connectedness_depression">
-            <div class="pub-title">Age-Specific Changes in the Effects of Social Connectedness and Loneliness on Depressive Symptoms: Evidence from the Korean Longitudinal Study of Ageing Before and During the COVID-19 Pandemic&ensp;<span class="tr" lang="ko">사회적 연결과 외로움이 우울 증상에 미치는 영향의 연령별 변화: 코로나19 이전과 유행기의 고령화연구패널조사 분석</span></div>
+        <div class="pub-item picked" id="social_connectedness_depression">
+            <button type="button" class="pick" lang="ko" data-for="social_connectedness_depression-n">우울 증상, 만남 횟수보다 외로움과 더 밀접</button>
+            <div class="pub-title ko" lang="ko">사회적 연결과 외로움이 우울 증상에 미치는 영향의 연령별 변화: 코로나19 이전과 유행기의 고령화연구패널조사 분석</div>
+            <div class="en-title">Age-Specific Changes in the Effects of Social Connectedness and Loneliness on Depressive Symptoms: Evidence from the Korean Longitudinal Study of Ageing Before and During the COVID-19 Pandemic</div>
             <div class="pub-authors">Juyeon Kim and <span class="me">Jungtaek Lee</span></div>
             <div class="pub-journal">Psychiatry Investigation, 2024, Vol. 21(5), pp. 475&ndash;486 <span class="badge badge-ssci">SSCI</span></div>
             <div class="more" lang="ko">
                 <button type="button" class="tab" aria-expanded="false" aria-controls="social_connectedness_depression-s">요약본</button><button type="button" class="tab" aria-expanded="false" aria-controls="social_connectedness_depression-n">기사용</button>
                 <div class="panel" id="social_connectedness_depression-s" hidden><dl><dt>질문</dt><dd>사람을 덜 만나는 것(사회적 단절)과 외로움은 우울 증상과 각각 어떻게 관련되는가? 이 관계는 연령대별로, 코로나19 전후로 다른가?</dd><dt>자료와 방법</dt><dd>고령화연구패널(KLoSA) 2014~2020년 자료에서 서울·경기·대구·경북에 사는 45세 이상 3,642명을 분석했다. 개인의 변하지 않는 특성을 통제하는 고정효과 모형을 쓰고 45~64세, 65~74세, 75세 이상을 비교했다.</dd><dt>결과</dt><dd>외로움은 만남 빈도보다 우울 증상과 훨씬 강하게 관련됐다. 45~64세는 코로나19 시기에 외로움과 우울의 관련성이 커졌고(계수 0.41→0.71), 75세 이상은 만남이 줄었는데도 외로움은 감소하고 우울 증상은 뚜렷하게 늘지 않았다.</dd><dt>유의점</dt><dd>인과효과가 아니라 관련성을 추정한 결과이며, 외로움은 한 문항으로 측정했다. 네 개 지역의 지역사회 거주자만 분석해 전국이나 요양시설 거주자로 일반화하기 어렵다.</dd></dl></div>
-                <div class="panel news" id="social_connectedness_depression-n" hidden><div class="text"><h4>우울 증상, 만남 횟수보다 외로움과 더 밀접</h4><p class="lead">사람을 얼마나 자주 만나는지보다 외롭다고 느끼는지가 우울 증상과 훨씬 밀접하게 관련된 것으로 나타났다. 코로나19 시기에는 중장년층에서 그 관계가 더 강해졌다.</p><p>연구진은 2014~2020년 서울·경기·대구·경북의 45세 이상 3,642명을 추적한 조사를 분석했다. 같은 사람의 우울 증상이 만남과 외로움에 따라 어떻게 달라지는지 살폈다.</p><p>45~64세는 외로움이 한 단계 높을 때 우울 점수(9점 만점)의 차이가 코로나19 전 0.41점에서 유행기 0.71점으로 커졌다. 반면 75세 이상은 만남이 줄었지만 외로움은 오히려 감소했고, 우울 증상은 뚜렷하게 늘지 않았다.</p><p>이는 정신건강을 살필 때 만남의 횟수뿐 아니라 외로움도 봐야 한다는 뜻이다. 다만 외로움이 우울의 원인이라고 확정한 연구는 아니다.</p><p class="src">원 논문: Juyeon Kim and Jungtaek Lee, Age-Specific Changes in the Effects of Social Connectedness and Loneliness on Depressive Symptoms: Evidence from the Korean Longitudinal Study of Ageing Before and During the COVID-19 Pandemic, Psychiatry Investigation, 2024, Vol. 21(5), pp. 475–486</p></div></div>
+                <div class="panel news" id="social_connectedness_depression-n" hidden><div class="text long"><h4>우울 증상, 만남 횟수보다 외로움과 더 밀접</h4><p class="lead">사람을 얼마나 자주 만나는지보다 외롭다고 느끼는지가 우울 증상과 훨씬 밀접하게 관련된 것으로 나타났다. 코로나19 시기에는 중장년층에서 그 관계가 더 강해졌다.</p><dl class="facts"><div><dt>자료</dt><dd>고령화연구패널조사 2014~2020년</dd></div><div><dt>대상</dt><dd>45세 이상 3,642명</dd></div><div><dt>지역</dt><dd>서울·경기·대구·경북</dd></div></dl><h5>만남의 횟수보다 외로움</h5><p>외로움이 한 단계 높을 때 우울 점수는 0.66점 높았다. 만남 횟수와 우울 점수의 관련은 0에 가까웠다.</p><figure class="fig"><figcaption>외로움과 우울의 관련은 45~64세에서 코로나 시기에 커졌다<small>외로움이 한 단계 높을 때 우울 점수의 차이, 점</small></figcaption><div class="r"><span>45~64세, 이전</span><div class="t"><i class="g z" style="left:0.00%"></i><i class="g" style="left:45.45%"></i><i class="g" style="left:90.91%"></i><i class="c" style="left:30.14%;width:14.11%"></i><i class="d" style="left:37.20%"></i></div><b>+0.41점</b></div><div class="r"><span>45~64세, 유행기</span><div class="t"><i class="g z" style="left:0.00%"></i><i class="g" style="left:45.45%"></i><i class="g" style="left:90.91%"></i><i class="c" style="left:46.31%;width:35.64%"></i><i class="d" style="left:64.13%"></i></div><b>+0.71점</b></div><div class="r"><span>65~74세, 이전</span><div class="t"><i class="g z" style="left:0.00%"></i><i class="g" style="left:45.45%"></i><i class="g" style="left:90.91%"></i><i class="c" style="left:48.60%;width:17.93%"></i><i class="d" style="left:57.56%"></i></div><b>+0.63점</b></div><div class="r"><span>65~74세, 유행기</span><div class="t"><i class="g z" style="left:0.00%"></i><i class="g" style="left:45.45%"></i><i class="g" style="left:90.91%"></i><i class="c" style="left:39.50%;width:31.43%"></i><i class="d" style="left:55.22%"></i></div><b>+0.61점</b></div><div class="r"><span>75세 이상, 이전</span><div class="t"><i class="g z" style="left:0.00%"></i><i class="g" style="left:45.45%"></i><i class="g" style="left:90.91%"></i><i class="c" style="left:70.09%;width:17.11%"></i><i class="d" style="left:78.65%"></i></div><b>+0.87점</b></div><div class="r"><span>75세 이상, 유행기</span><div class="t"><i class="g z" style="left:0.00%"></i><i class="g" style="left:45.45%"></i><i class="g" style="left:90.91%"></i><i class="c" style="left:58.34%;width:24.66%"></i><i class="d" style="left:70.67%"></i></div><b>+0.78점</b></div><div class="r ax"><span></span><div class="t"><em style="left:0.00%">0</em><em style="left:45.45%">0.5</em><em style="left:90.91%">1</em></div><b></b></div><p class="fn">가로선은 95% 신뢰구간(논문의 표준오차로 계산).<br>자료: 논문 표 4 · <a href="figures/social_connectedness_depression.png">그림 파일</a></p></figure><h5>코로나 시기 45~64세에서 관련 커져</h5><p>45~64세에서 외로움 한 단계에 따른 우울 점수 차이는 코로나 전 0.41점에서 유행기 0.71점으로 커졌다. 65~74세와 75세 이상에서는 비슷하거나 조금 작아졌다.</p><h5>75세 이상은 우울 증가가 뚜렷하지 않아</h5><p>45~64세의 우울 점수는 2020년에 2014년보다 0.48점 높았다. 75세 이상은 이 증가가 대부분 상쇄돼 큰 변화가 없었다.</p><h5>어떻게 비교했나</h5><p>같은 사람을 여러 해 추적해, 외로움과 만남이 달라질 때 우울 점수가 어떻게 달라지는지 살폈다.</p><h5>주의할 점</h5><p>관련성을 본 연구로, 외로움이 우울의 원인이라고 확정하지는 않는다. 코로나 전후의 차이를 따로 검정한 값은 논문에 없다. 네 지역 결과여서 전국으로 넓히기도 어렵다.</p><div class="tw"><table><caption>주요 수치</caption><thead><tr><th scope="col">항목</th><th scope="col">우울 점수 차이</th><th scope="col">표준오차</th><th scope="col">원문</th></tr></thead><tbody><tr><th scope="row">외로움 한 단계, 전체</th><td>+0.66점</td><td>0.02</td><td>표 3</td></tr><tr><th scope="row">만남 횟수 월 1회, 전체</th><td>+0.005점</td><td>0.003</td><td>표 3</td></tr><tr><th scope="row">45~64세 외로움, 코로나 전</th><td>+0.41점</td><td>0.04</td><td>표 4</td></tr><tr><th scope="row">45~64세 외로움, 유행기</th><td>+0.71점</td><td>0.10</td><td>표 4</td></tr><tr><th scope="row">2020년 변화, 45~64세</th><td>+0.48점</td><td>0.06</td><td>표 2</td></tr><tr><th scope="row">2020년 변화의 75세 이상 추가분</th><td>−0.44점</td><td>0.09</td><td>표 2</td></tr></tbody></table></div><p class="fn">개인 고정효과 모형. 2020년 변화는 2014년과 견준 값이다. 우울 점수의 평균은 45~64세 1.64점, 75세 이상 2.20점이다(표 1).</p><p class="src">원 논문: Juyeon Kim and Jungtaek Lee, Age-Specific Changes in the Effects of Social Connectedness and Loneliness on Depressive Symptoms: Evidence from the Korean Longitudinal Study of Ageing Before and During the COVID-19 Pandemic, Psychiatry Investigation, 2024, Vol. 21(5), pp. 475–486<br>이 글 주소: https://jl422394.github.io/#social_connectedness_depression</p></div></div>
             </div>
         </div>
 
         <div class="pub-item picked" id="phi_mers">
             <button type="button" class="pick" lang="ko" data-for="phi_mers-n">메르스 때 보험 가입자 외래 더 줄였다</button>
-            <div class="pub-title">Effects of Private Health Insurance on Healthcare Services During the MERS Pandemic: Evidence from Korea&ensp;<span class="tr" lang="ko">메르스 유행기 민간의료보험이 의료서비스 이용에 미친 영향: 한국의 실증 근거</span></div>
+            <div class="pub-title ko" lang="ko">메르스 유행기 민간의료보험이 의료서비스 이용에 미친 영향: 한국의 실증 근거</div>
+            <div class="en-title">Effects of Private Health Insurance on Healthcare Services During the MERS Pandemic: Evidence from Korea</div>
             <div class="pub-authors"><span class="me">Jungtaek Lee</span></div>
             <div class="pub-journal">Heliyon, 2023, Vol. 9(12), e22241 <span class="badge badge-sci">SCI</span></div>
             <div class="more" lang="ko">
@@ -163,58 +170,68 @@
             </div>
         </div>
 
-        <div class="pub-item" id="vaccination_isolation">
-            <div class="pub-title">The Effect of Vaccination on Social Isolation During the COVID-19 Pandemic&ensp;<span class="tr" lang="ko">코로나19 팬데믹 기간 백신 접종이 사회적 고립에 미친 영향</span></div>
+        <div class="pub-item picked" id="vaccination_isolation">
+            <button type="button" class="pick" lang="ko" data-for="vaccination_isolation-n">백신 접종자, 대면 만남 늘고 외로움 줄어</button>
+            <div class="pub-title ko" lang="ko">코로나19 팬데믹 기간 백신 접종이 사회적 고립에 미친 영향</div>
+            <div class="en-title">The Effect of Vaccination on Social Isolation During the COVID-19 Pandemic</div>
             <div class="pub-authors"><span class="me">Jungtaek Lee</span></div>
             <div class="pub-journal">Applied Economics Letters, 2023, Vol. 30(15), pp. 1987&ndash;1994 <span class="badge badge-ssci">SSCI</span></div>
             <div class="more" lang="ko">
                 <button type="button" class="tab" aria-expanded="false" aria-controls="vaccination_isolation-s">요약본</button><button type="button" class="tab" aria-expanded="false" aria-controls="vaccination_isolation-n">기사용</button>
                 <div class="panel" id="vaccination_isolation-s" hidden><dl><dt>질문</dt><dd>코로나19 백신 접종은 대면 교류와 외로움의 변화와 관련이 있는가?</dd><dt>자료와 방법</dt><dd>미국 Understanding America Study(UAS) 패널 6,049명의 2020년 3월~2021년 7월 반복 조사를 분석했다. 개인의 변하지 않는 특성을 통제하는 고정효과 모형을 사용했다.</dd><dt>결과</dt><dd>백신 접종은 지난 한 주에 가족·친구를 직접 만난 사람의 비율이 약 2%포인트 높은 것과 관련됐다. 외로움을 느낀 날이 있었다는 비율은 약 1%포인트 낮았고, 접종 후 기간이 길수록 효과가 대체로 커지는 양상이었다.</dd><dt>유의점</dt><dd>시간에 따라 변하는 관찰되지 않은 요인은 통제하지 못해 인과효과로 단정하기 어렵다. 변화 폭이 작고 미국 자료에 기초한 결과다.</dd></dl></div>
-                <div class="panel news" id="vaccination_isolation-n" hidden><div class="text"><h4>백신 접종자, 대면 만남 늘고 외로움 줄어</h4><p class="lead">코로나19 백신 접종 이후 가족·친구를 직접 만나는 사람은 늘고 외로움은 줄어든 것으로 나타났다. 다만 변화의 크기는 1~2%포인트로 작았다.</p><p>이정택 동국대 부교수는 미국인 6,049명을 2020년 3월부터 2021년 7월까지 반복 조사한 자료를 분석했다. 같은 사람의 접종 전후 변화를 중심으로 살폈다.</p><p>접종은 지난 한 주 동안 가족이나 친구를 직접 만났다는 비율이 약 2%포인트 높은 것과 관련됐다. 외로움을 느낀 날이 있었다는 비율은 약 1%포인트 낮았다. 접종 후 시간이 지날수록 이런 관계는 대체로 커졌다.</p><p>백신이 감염 예방뿐 아니라 사회적 관계의 회복과도 관련될 수 있다는 의미다. 다만 접종 무렵 달라진 다른 상황의 영향을 모두 걸러내지는 못했다.</p><p class="src">원 논문: Jungtaek Lee, The Effect of Vaccination on Social Isolation During the COVID-19 Pandemic, Applied Economics Letters, 2023, Vol. 30(15), pp. 1987–1994</p></div></div>
+                <div class="panel news" id="vaccination_isolation-n" hidden><div class="text long"><h4>백신 접종자, 대면 만남 늘고 외로움 줄어</h4><p class="lead">코로나19 백신 접종 이후 가족·친구를 직접 만나는 사람은 늘고 외로움은 줄어든 것으로 나타났다. 다만 변화의 크기는 1~2%포인트로 작았다.</p><dl class="facts"><div><dt>자료</dt><dd>미국 성인 패널조사(UAS)</dd></div><div><dt>기간</dt><dd>2020년 3월~2021년 7월</dd></div><div><dt>대상</dt><dd>6,049명, 관측치 127,624개</dd></div></dl><h5>만난 사람은 늘고 외로움은 줄어</h5><p>백신을 맞은 뒤 지난 한 주에 가족이나 친구를 직접 만났다는 비율은 1.9%포인트 높았다. 외로움을 느낀 날이 있었다는 비율은 1.1%포인트 낮았다.</p><figure class="fig"><figcaption>접종 3주 뒤부터 대면 만남이 늘었다<small>가족·친구를 직접 만난 비율의 변화, 접종 전 대비 %포인트</small></figcaption><div class="r"><span>접종 1~2주</span><div class="t"><i class="g z" style="left:14.29%"></i><i class="g" style="left:42.86%"></i><i class="g" style="left:71.43%"></i><i class="c" style="left:11.99%;width:27.44%"></i><i class="d o" style="left:25.71%"></i></div><b>+0.8%p</b></div><div class="r"><span>3~4주</span><div class="t"><i class="g z" style="left:14.29%"></i><i class="g" style="left:42.86%"></i><i class="g" style="left:71.43%"></i><i class="c" style="left:32.45%;width:29.68%"></i><i class="d" style="left:47.29%"></i></div><b>+2.3%p</b></div><div class="r"><span>5~6주</span><div class="t"><i class="g z" style="left:14.29%"></i><i class="g" style="left:42.86%"></i><i class="g" style="left:71.43%"></i><i class="c" style="left:42.48%;width:33.04%"></i><i class="d" style="left:59.00%"></i></div><b>+3.1%p</b></div><div class="r"><span>7~8주</span><div class="t"><i class="g z" style="left:14.29%"></i><i class="g" style="left:42.86%"></i><i class="g" style="left:71.43%"></i><i class="c" style="left:36.39%;width:38.64%"></i><i class="d" style="left:55.71%"></i></div><b>+2.9%p</b></div><div class="r"><span>9~10주</span><div class="t"><i class="g z" style="left:14.29%"></i><i class="g" style="left:42.86%"></i><i class="g" style="left:71.43%"></i><i class="c" style="left:32.23%;width:50.96%"></i><i class="d" style="left:57.71%"></i></div><b>+3.0%p</b></div><div class="r ax"><span></span><div class="t"><em style="left:14.29%">0</em><em style="left:42.86%">2</em><em style="left:71.43%">4</em></div><b></b></div><p class="fn">가로선은 95% 신뢰구간(논문의 표준오차로 계산). 빈 점은 5% 수준에서 유의하지 않은 값이다.<br>자료: 논문 표 2, 고정효과 · <a href="figures/vaccination_isolation.png">그림 파일</a></p></figure><h5>접종 3주 뒤부터 뚜렷해져</h5><p>접종 직후 2주 동안에는 대면 만남의 변화가 뚜렷하지 않았다. 3~4주에는 2.3%포인트, 5주 이후에는 약 3%포인트 높았다.</p><h5>어떻게 비교했나</h5><p>같은 사람의 접종 전과 후를 비교했다. 거주하는 주, 조사 시기, 외출 제한 조치의 영향도 함께 고려했다.</p><h5>무엇을 뜻하나</h5><p>백신이 감염 예방뿐 아니라 사회적 관계의 회복과도 관련될 수 있음을 보여준다.</p><h5>주의할 점</h5><p>변화의 크기는 작다. 접종 무렵 함께 달라진 다른 상황의 영향을 모두 걸러 내지는 못했다.</p><div class="tw"><table><caption>주요 수치</caption><thead><tr><th scope="col">지표</th><th scope="col">접종 후 변화</th><th scope="col">표준오차</th><th scope="col">원문</th></tr></thead><tbody><tr><th scope="row">직접 만난 사람의 비율</th><td>+1.9%포인트</td><td>0.4</td><td>표 2</td></tr><tr><th scope="row">직접 만난 날 (주)</th><td>+0.05일</td><td>0.03</td><td>표 2</td></tr><tr><th scope="row">외로움을 느낀 날이 있는 비율</th><td>−1.1%포인트</td><td>0.4</td><td>표 3</td></tr><tr><th scope="row">외로움의 빈도 점수</th><td>−0.02점</td><td>0.01</td><td>표 3</td></tr></tbody></table></div><p class="fn">개인 고정효과 모형. 만난 날의 변화는 10% 수준에서만 유의하다. 전체 응답에서 직접 만난 비율은 87.8%, 외로움을 느낀 비율은 30.8%였다(표 1).</p><p class="src">원 논문: Jungtaek Lee, The Effect of Vaccination on Social Isolation During the COVID-19 Pandemic, Applied Economics Letters, 2023, Vol. 30(15), pp. 1987–1994<br>이 글 주소: https://jl422394.github.io/#vaccination_isolation</p></div></div>
             </div>
         </div>
 
-        <div class="pub-item" id="social_cognitive">
-            <div class="pub-title">Social Connectedness and Cognitive Function Before and During COVID-19: A Longitudinal Study of Korean Older Adults with an Instrumental Variable Regression&ensp;<span class="tr" lang="ko">코로나19 이전과 유행기의 사회적 연결과 인지기능: 도구변수 회귀를 이용한 한국 고령자 종단연구</span></div>
+        <div class="pub-item picked" id="social_cognitive">
+            <button type="button" class="pick" lang="ko" data-for="social_cognitive-n">만남 줄면 노인 인지점수 낮아질 수 있다</button>
+            <div class="pub-title ko" lang="ko">코로나19 이전과 유행기의 사회적 연결과 인지기능: 도구변수 회귀를 이용한 한국 고령자 종단연구</div>
+            <div class="en-title">Social Connectedness and Cognitive Function Before and During COVID-19: A Longitudinal Study of Korean Older Adults with an Instrumental Variable Regression</div>
             <div class="pub-authors"><span class="me">Jungtaek Lee</span> and Juyeon Kim</div>
             <div class="pub-journal">Psychiatry Investigation, 2023, Vol. 20(4), pp. 325&ndash;333 <span class="badge badge-ssci">SSCI</span></div>
             <div class="more" lang="ko">
                 <button type="button" class="tab" aria-expanded="false" aria-controls="social_cognitive-s">요약본</button><button type="button" class="tab" aria-expanded="false" aria-controls="social_cognitive-n">기사용</button><a class="slides" href="videos/slide_social_cognitive.html" target="_blank" rel="noopener">발표 슬라이드</a>
                 <div class="panel" id="social_cognitive-s" hidden><dl><dt>질문</dt><dd>친구·친척·이웃을 만나는 횟수가 줄면 고령층의 인지기능도 낮아지는가?</dd><dt>자료와 방법</dt><dd>고령화연구패널 2016~2020년 자료에서 서울·경기·대구·경북 거주자 2,792명을 분석했다. 코로나19 시기(2020년)를 만남 빈도를 바꾼 외부 충격(도구변수)으로 삼아 2단계 회귀분석을 했다.</dd><dt>결과</dt><dd>월평균 만남 횟수는 코로나19 이전 5.54회에서 2020년 4.54회로 줄었다. 월 만남이 1회 늘면 인지기능 점수(30점 만점)가 확률효과 모형에서 0.15점, 고정효과 모형에서 0.50점 높아지는 것으로 추정됐다.</dd><dt>유의점</dt><dd>고정효과 추정치(0.50, 표준오차 0.29)는 5% 수준에서 유의하지 않다. 2020년에는 만남 외의 변화도 있었을 수 있어 인과 해석에 주의해야 하며, 네 개 지역의 유행 첫해만 분석했다.</dd></dl></div>
-                <div class="panel news" id="social_cognitive-n" hidden><div class="text"><h4>만남 줄면 노인 인지점수 낮아질 수 있다</h4><p class="lead">친구·친척·이웃과의 만남이 줄면 고령층의 인지기능 점수가 낮아질 수 있다는 분석이 나왔다. 코로나19로 만남이 줄어든 상황을 이용한 연구다.</p><p>연구진은 서울·경기·대구·경북 거주자 2,792명의 2016~2020년 조사를 분석했다. 월평균 만남은 유행 전 5.54회에서 2020년 4.54회로 줄었다.</p><p>분석 결과 한 달에 한 번 더 만날 때 인지기능 점수는 30점 만점에 약 0.15점 높은 것으로 추정됐다. 다른 분석 방식에서는 0.50점이었지만 통계적 불확실성이 더 컸다.</p><p>이 결과는 감염병 유행 때도 고령층의 교류를 이어갈 방법이 필요함을 보여준다. 다만 2020년에는 만남 말고도 많은 것이 달라져, 점수 변화를 모두 만남 탓으로 보기는 어렵다.</p><p class="src">원 논문: Jungtaek Lee and Juyeon Kim, Social Connectedness and Cognitive Function Before and During COVID-19: A Longitudinal Study of Korean Older Adults with an Instrumental Variable Regression, Psychiatry Investigation, 2023, Vol. 20(4), pp. 325–333</p></div></div>
+                <div class="panel news" id="social_cognitive-n" hidden><div class="text long"><h4>만남 줄면 노인 인지점수 낮아질 수 있다</h4><p class="lead">친구·친척·이웃과의 만남이 줄면 고령층의 인지기능 점수가 낮아질 수 있다는 분석이 나왔다. 코로나19로 만남이 줄어든 상황을 이용한 연구다.</p><dl class="facts"><div><dt>자료</dt><dd>고령화연구패널조사 2016~2020년</dd></div><div><dt>대상</dt><dd>2,792명</dd></div><div><dt>지역</dt><dd>서울·경기·대구·경북</dd></div></dl><h5>한 달에 한 번 더 만나면 0.15점</h5><p>친구·친척·이웃을 한 달에 한 번 더 만날 때 인지기능 점수(30점 만점)는 0.15점 높아지는 것으로 추정됐다. 개인의 타고난 차이까지 걸러 낸 분석에서는 0.50점이었지만 불확실성이 커 5% 수준에서 유의하지 않았다.</p><figure class="fig"><figcaption>만남이 잦을수록 인지점수가 높았지만 크기는 방법마다 달랐다<small>만남이 월 1회 늘 때 인지기능 점수의 변화, 점</small></figcaption><div class="r"><span>단순 비교 ①</span><div class="t"><i class="g z" style="left:14.29%"></i><i class="g" style="left:50.00%"></i><i class="g" style="left:85.71%"></i><i class="c" style="left:19.79%;width:2.21%"></i><i class="d" style="left:20.90%"></i></div><b>+0.09점</b></div><div class="r"><span>단순 비교 ②</span><div class="t"><i class="g z" style="left:14.29%"></i><i class="g" style="left:50.00%"></i><i class="g" style="left:85.71%"></i><i class="c" style="left:15.03%;width:2.60%"></i><i class="d" style="left:16.33%"></i></div><b>+0.03점</b></div><div class="r"><span>코로나 이용 ①</span><div class="t"><i class="g z" style="left:14.29%"></i><i class="g" style="left:50.00%"></i><i class="g" style="left:85.71%"></i><i class="c" style="left:15.31%;width:18.96%"></i><i class="d" style="left:24.79%"></i></div><b>+0.15점</b></div><div class="r"><span>코로나 이용 ②</span><div class="t"><i class="g z" style="left:14.29%"></i><i class="g" style="left:50.00%"></i><i class="g" style="left:85.71%"></i><i class="c" style="left:10.31%;width:79.88%"></i><i class="d o" style="left:50.25%"></i></div><b>+0.50점</b></div><div class="r ax"><span></span><div class="t"><em style="left:14.29%">0</em><em style="left:50.00%">0.5</em><em style="left:85.71%">1</em></div><b></b></div><p class="fn">가로선은 95% 신뢰구간(논문의 표준오차로 계산). 빈 점은 5% 수준에서 유의하지 않은 값이다. ①은 사람 간 차이를 포함한 분석(확률효과), ②는 같은 사람의 변화만 본 분석(고정효과)이다.<br>자료: 논문 표 2, 표 4 · <a href="figures/social_cognitive.png">그림 파일</a></p></figure><h5>만남은 월 5.5회에서 4.5회로</h5><p>코로나19 첫해인 2020년에 월평균 만남은 5.54회에서 4.54회로 줄었다. 같은 시기 인지기능 평균은 25.5점에서 25.1점으로 낮아졌다.</p><h5>어떻게 비교했나</h5><p>만남이 적어서 인지기능이 떨어지는지, 인지기능이 떨어져서 덜 만나는지 구분하기 어렵다. 연구진은 코로나19로 만남이 줄어든 상황을 이용해 만남의 영향을 추정했다.</p><h5>주의할 점</h5><p>2020년에는 만남 말고도 많은 것이 달라졌다. 인지기능의 변화를 모두 만남 탓으로 볼 수는 없다. 네 지역, 유행 첫해의 결과다.</p><div class="tw"><table><caption>주요 수치</caption><thead><tr><th scope="col">항목</th><th scope="col">값</th><th scope="col">표준오차</th><th scope="col">원문</th></tr></thead><tbody><tr><th scope="row">만남 1회의 효과 (확률효과)</th><td>+0.15점</td><td>0.07</td><td>표 4</td></tr><tr><th scope="row">만남 1회의 효과 (고정효과)</th><td>+0.50점</td><td>0.29</td><td>표 4</td></tr><tr><th scope="row">2020년 만남 변화 (고정효과)</th><td>−0.57회</td><td>0.22</td><td>표 3</td></tr><tr><th scope="row">2020년 인지점수 변화 (고정효과)</th><td>−0.31점</td><td>0.14</td><td>표 3</td></tr><tr><th scope="row">월평균 만남, 코로나 전 → 2020년</th><td>5.54 → 4.54회</td><td>–</td><td>표 1</td></tr></tbody></table></div><p class="fn">만남의 효과는 코로나19 시기를 도구변수로 쓴 2단계 추정이다. 인지기능은 간이정신상태검사(MMSE) 점수다.</p><p class="src">원 논문: Jungtaek Lee and Juyeon Kim, Social Connectedness and Cognitive Function Before and During COVID-19: A Longitudinal Study of Korean Older Adults with an Instrumental Variable Regression, Psychiatry Investigation, 2023, Vol. 20(4), pp. 325–333<br>이 글 주소: https://jl422394.github.io/#social_cognitive</p></div></div>
             </div>
         </div>
 
-        <div class="pub-item" id="insurance_mental_health">
-            <div class="pub-title">The Role of Health Insurance in Mental Healthcare for Young Adults&ensp;<span class="tr" lang="ko">청년의 정신건강 의료에서 건강보험의 역할</span></div>
+        <div class="pub-item picked" id="insurance_mental_health">
+            <button type="button" class="pick" lang="ko" data-for="insurance_mental_health-n">건강보험, 청년 정신건강 진료 늘렸다</button>
+            <div class="pub-title ko" lang="ko">청년의 정신건강 의료에서 건강보험의 역할</div>
+            <div class="en-title">The Role of Health Insurance in Mental Healthcare for Young Adults</div>
             <div class="pub-authors"><span class="me">Jungtaek Lee</span> and Juyeon Kim</div>
             <div class="pub-journal">Applied Economics, 2020, Vol. 52(42), pp. 4577&ndash;4593 <span class="badge badge-ssci">SSCI</span></div>
             <div class="more" lang="ko">
                 <button type="button" class="tab" aria-expanded="false" aria-controls="insurance_mental_health-s">요약본</button><button type="button" class="tab" aria-expanded="false" aria-controls="insurance_mental_health-n">기사용</button>
                 <div class="panel" id="insurance_mental_health-s" hidden><dl><dt>질문</dt><dd>건강보험이 청년의 정신건강 의료 이용에 어떤 영향을 주는지 살펴본다.</dd><dt>자료와 방법</dt><dd>미국 NHIS 2011~2013년 자료로, 부모 보험에 남을 수 있는 한도인 26세를 전후해 비교하는 회귀불연속설계를 적용한다.</dd><dt>결과</dt><dd>건강보험은 청년의 정신건강 의료 이용을 늘렸지만 신체건강 의료 이용에는 영향을 주지 않았다. 효과는 정신건강 상태에 따라 달랐다.</dd><dt>유의점</dt><dd>26세 전후 청년에 대한 2011~2013년의 단기 결과여서 다른 연령이나 제도에 그대로 적용하기 어렵다.</dd></dl></div>
-                <div class="panel news" id="insurance_mental_health-n" hidden><div class="text"><h4>건강보험, 청년 정신건강 진료 늘렸다</h4><p class="lead">미국 청년은 건강보험이 있을 때 정신건강 의료를 더 많이 이용하는 것으로 분석됐다. 신체건강 의료 이용에는 이런 영향이 없었다.</p><p>미국에서는 ‘오바마케어’에 따라 26세 전까지 부모의 건강보험에 남을 수 있다. 26세가 되면 이 자격이 끝난다.</p><p>연구진은 2011~2013년 미국 건강조사를 이용해 26세 직전과 직후의 청년을 비교했다. 나이가 비슷한 두 집단을 견줘 보험의 영향을 가려냈다.</p><p>결과는 정신건강 진료가 신체 진료보다 보험 유무에 더 민감할 수 있음을 시사한다. 효과의 크기는 정신건강 상태에 따라 차이가 있었다.</p><p>다만 26세 전후에 한정된 결과다. 다른 연령층이나 한국의 건강보험에 그대로 적용하기는 어렵다.</p><p class="src">원 논문: Jungtaek Lee and Juyeon Kim, The Role of Health Insurance in Mental Healthcare for Young Adults, Applied Economics, 2020, Vol. 52(42), pp. 4577–4593</p></div></div>
+                <div class="panel news" id="insurance_mental_health-n" hidden><div class="text long"><h4>건강보험, 청년 정신건강 진료 늘렸다</h4><p class="lead">미국 청년은 건강보험이 있을 때 정신건강 의료를 더 많이 이용하는 것으로 분석됐다. 신체건강 의료 이용에는 이런 영향이 없었다.</p><dl class="facts"><div><dt>자료</dt><dd>미국 국민건강면접조사(NHIS) 2011~2013년</dd></div><div><dt>대상</dt><dd>26세 전후의 청년</dd></div><div><dt>비교</dt><dd>부모 보험 자격이 끝나는 26세 직전과 직후</dd></div></dl><h5>정신건강 진료만 늘어</h5><p>건강보험이 있으면 청년의 정신건강 의료 이용이 늘었다. 신체건강 의료 이용에는 영향이 없었다.</p><h5>어떻게 비교했나</h5><p>미국에서는 오바마케어에 따라 26세 전까지 부모의 건강보험에 남을 수 있다. 연구진은 이 자격이 끝나는 26세를 기준으로 나이가 비슷한 청년들을 비교했다.</p><h5>무엇을 뜻하나</h5><p>정신건강 의료가 신체건강 의료보다 보험 유무에 더 민감하게 반응할 수 있음을 보여준다. 영향은 정신건강 상태에 따라 달랐다.</p><h5>주의할 점</h5><p>26세 전후에 한정된 단기 결과다. 다른 연령층이나 한국의 건강보험에 그대로 적용하기는 어렵다.</p><div class="tw"><table><caption>주요 결과</caption><thead><tr><th scope="col">의료 이용</th><th scope="col">건강보험의 영향</th></tr></thead><tbody><tr><th scope="row">정신건강 의료</th><td>늘어남</td></tr><tr><th scope="row">신체건강 의료</th><td>영향 없음</td></tr><tr><th scope="row">정신건강 상태별</th><td>상태에 따라 차이</td></tr></tbody></table></div><p class="fn">논문 초록의 결과를 정리했다. 초록에는 효과의 크기가 나오지 않는다.</p><p class="src">원 논문: Jungtaek Lee and Juyeon Kim, The Role of Health Insurance in Mental Healthcare for Young Adults, Applied Economics, 2020, Vol. 52(42), pp. 4577–4593<br>이 글 주소: https://jl422394.github.io/#insurance_mental_health</p></div></div>
             </div>
         </div>
 
-        <div class="pub-item" id="insurance_risky_behaviors">
-            <div class="pub-title">Effects of Health Insurance Coverage on Risky Behaviors&ensp;<span class="tr" lang="ko">건강보험 보장이 위험행동에 미치는 영향</span></div>
+        <div class="pub-item picked" id="insurance_risky_behaviors">
+            <button type="button" class="pick" lang="ko" data-for="insurance_risky_behaviors-n">건강보험 잃어도 흡연·음주 변화 없었다</button>
+            <div class="pub-title ko" lang="ko">건강보험 보장이 위험행동에 미치는 영향</div>
+            <div class="en-title">Effects of Health Insurance Coverage on Risky Behaviors</div>
             <div class="pub-authors"><span class="me">Jungtaek Lee</span></div>
             <div class="pub-journal">Health Economics, 2018, Vol. 27(4), pp. 762&ndash;777 <span class="badge badge-ssci">SSCI</span></div>
             <div class="more" lang="ko">
                 <button type="button" class="tab" aria-expanded="false" aria-controls="insurance_risky_behaviors-s">요약본</button><button type="button" class="tab" aria-expanded="false" aria-controls="insurance_risky_behaviors-n">기사용</button>
                 <div class="panel" id="insurance_risky_behaviors-s" hidden><dl><dt>질문</dt><dd>건강보험 보장 여부가 청년의 흡연·음주와 예방의료 이용을 바꾸는지 살펴본다.</dd><dt>자료와 방법</dt><dd>미국 NHIS 2011~2013년 자료로, 부모 보험 가입 한도인 26세를 전후해 비교하는 회귀불연속설계를 적용한다.</dd><dt>결과</dt><dd>26세가 되면 보험을 잃을 확률이 7~10%p 높아졌다. 그러나 흡연·음주와 예방의료 이용에는 변화가 나타나지 않았다.</dd><dt>유의점</dt><dd>26세 전후의 단기 결과이며, 변화가 확인되지 않았다는 것이 효과가 전혀 없다는 증명은 아니다.</dd></dl></div>
-                <div class="panel news" id="insurance_risky_behaviors-n" hidden><div class="text"><h4>건강보험 잃어도 흡연·음주 변화 없었다</h4><p class="lead">미국 청년이 26세를 넘어 건강보험을 잃기 쉬워져도 담배나 술을 하는 행동은 달라지지 않는 것으로 분석됐다.</p><p>미국에서는 26세 전까지 부모의 건강보험에 남을 수 있다. 분석 결과 26세가 되면 보험을 잃을 확률이 7~10%포인트 높아졌다.</p><p>하지만 흡연과 음주는 눈에 띄게 변하지 않았다. 예방 목적의 의료 이용에서도 차이가 확인되지 않았다.</p><p>연구는 2011~2013년 미국 건강조사를 활용해 26세 직전과 직후를 비교했다. 보험이 있으면 건강 관리를 소홀히 할 수 있다는 가설을 뒷받침하는 결과는 나오지 않았다.</p><p>다만 26세 무렵의 단기 변화를 본 것이다. 다른 연령층이나 장기적인 영향까지 말해주지는 않는다.</p><p class="src">원 논문: Jungtaek Lee, Effects of Health Insurance Coverage on Risky Behaviors, Health Economics, 2018, Vol. 27(4), pp. 762–777</p></div></div>
+                <div class="panel news" id="insurance_risky_behaviors-n" hidden><div class="text long"><h4>건강보험 잃어도 흡연·음주 변화 없었다</h4><p class="lead">미국 청년이 26세를 넘어 건강보험을 잃기 쉬워져도 담배나 술을 하는 행동은 달라지지 않는 것으로 분석됐다.</p><dl class="facts"><div><dt>자료</dt><dd>미국 국민건강면접조사(NHIS) 2011~2013년</dd></div><div><dt>대상</dt><dd>26세 전후의 청년</dd></div><div><dt>비교</dt><dd>부모 보험 자격이 끝나는 26세 직전과 직후</dd></div></dl><h5>보험은 잃어도 행동은 그대로</h5><p>26세가 되면 건강보험을 잃을 확률이 7~10%포인트 높아졌다. 그러나 흡연과 음주, 예방 목적의 의료 이용에서는 변화가 나타나지 않았다.</p><h5>어떻게 비교했나</h5><p>오바마케어는 2010년 9월부터 부모의 건강보험에 남을 수 있는 나이를 26세까지로 넓혔다. 연구는 이 자격이 끝나는 26세 직전과 직후의 청년을 비교했다.</p><h5>무엇을 뜻하나</h5><p>보험이 있으면 건강 관리를 소홀히 할 수 있다는 가설이 있다. 이 연구에서는 그런 변화가 확인되지 않았다.</p><h5>주의할 점</h5><p>26세 무렵의 단기 변화를 본 것이다. 변화가 확인되지 않았다는 것이 영향이 전혀 없다는 증명은 아니다.</p><div class="tw"><table><caption>주요 결과</caption><thead><tr><th scope="col">항목</th><th scope="col">26세 전후의 변화</th></tr></thead><tbody><tr><th scope="row">건강보험을 잃을 확률</th><td>+7~10%포인트</td></tr><tr><th scope="row">흡연</th><td>변화 없음</td></tr><tr><th scope="row">음주</th><td>변화 없음</td></tr><tr><th scope="row">예방 목적의 의료 이용</th><td>변화 없음</td></tr></tbody></table></div><p class="fn">논문 초록의 결과를 정리했다.</p><p class="src">원 논문: Jungtaek Lee, Effects of Health Insurance Coverage on Risky Behaviors, Health Economics, 2018, Vol. 27(4), pp. 762–777<br>이 글 주소: https://jl422394.github.io/#insurance_risky_behaviors</p></div></div>
             </div>
         </div>
 
-        <div class="pub-item" id="sunday_alcohol_crime">
-            <div class="pub-title">Did Legalization of Sunday Alcohol Sales Increase Crime in the United States? Evidence from Seven States&ensp;<span class="tr" lang="ko">일요일 주류 판매 합법화는 미국의 범죄를 늘렸는가? 7개 주의 실증 근거</span></div>
+        <div class="pub-item picked" id="sunday_alcohol_crime">
+            <button type="button" class="pick" lang="ko" data-for="sunday_alcohol_crime-n">일요일 술 판매 허용하자 일요일 밤 범죄 늘었다</button>
+            <div class="pub-title ko" lang="ko">일요일 주류 판매 합법화는 미국의 범죄를 늘렸는가? 7개 주의 실증 근거</div>
+            <div class="en-title">Did Legalization of Sunday Alcohol Sales Increase Crime in the United States? Evidence from Seven States</div>
             <div class="pub-authors">Baris K. Y&ouml;r&uuml;k and <span class="me">Jungtaek Lee</span></div>
             <div class="pub-journal">Journal of Studies on Alcohol and Drugs, 2018, Vol. 79(6), pp. 816&ndash;825 <span class="badge badge-ssci">SSCI</span></div>
             <div class="more" lang="ko">
                 <button type="button" class="tab" aria-expanded="false" aria-controls="sunday_alcohol_crime-s">요약본</button><button type="button" class="tab" aria-expanded="false" aria-controls="sunday_alcohol_crime-n">기사용</button>
                 <div class="panel" id="sunday_alcohol_crime-s" hidden><dl><dt>질문</dt><dd>일요일 주류 소매판매를 허용하면 범죄가 늘어나는가, 늘어난다면 다른 요일까지 영향이 있는가.</dd><dt>자료와 방법</dt><dd>2000~2010년 FBI 범죄자료(NIBRS)로 판매를 허용한 3개 주(콜로라도·델라웨어·매사추세츠)와 금지를 유지한 4개 주를 비교했다(이중차분형 모형). 주된 결과는 일요일 오후 6시~월요일 오전 6시에 발생한 범죄이며, 술집·식당 범죄와 21세 미만의 범죄는 제외했다.</dd><dt>결과</dt><dd>허용 이후 일요일 밤 범죄가 늘어 폭력범죄는 약 16%, 재산범죄는 약 20~23% 증가했다. 모든 요일을 합친 범죄에는 유의한 영향이 없었다.</dd><dt>유의점</dt><dd>처리 주가 3곳이고 NIBRS 참여 경찰서만 분석했으므로 미국 전체로 일반화하기 어렵다. 기록된 시각이 실제 발생이 아니라 신고 시각일 수 있다.</dd></dl></div>
-                <div class="panel news" id="sunday_alcohol_crime-n" hidden><div class="text"><h4>일요일 술 판매 허용하자 일요일 밤 범죄 늘었다</h4><p class="lead">미국 일부 주에서 일요일 술 판매를 허용한 뒤 일요일 밤 범죄가 늘었다. 다만 일주일 전체 범죄가 늘었다는 증거는 없었다.</p><p>판매를 허용한 주에서는 일요일 밤 폭력범죄가 허용 전보다 약 16% 늘었다. 절도 등 재산범죄는 약 20~23% 증가했다. 여기서 일요일 밤은 오후 6시부터 다음 날 오전 6시까지다.</p><p>연구진은 2000~2010년 미국 연방수사국(FBI) 범죄자료를 분석했다. 판매를 허용한 3개 주와 계속 금지한 4개 주의 변화를 비교했다. 술과 관련이 적은 사기·위조 범죄에서는 뚜렷한 변화가 없었다.</p><p>규제 완화의 영향은 특정 요일에 집중될 수 있다는 뜻이다.</p><p>다만 분석 대상은 7개 주의 일부 지역이다. 다른 지역이나 나라에서도 같다고 볼 수는 없다.</p><p class="src">원 논문: Baris K. Yörük and Jungtaek Lee, Did Legalization of Sunday Alcohol Sales Increase Crime in the United States? Evidence from Seven States, Journal of Studies on Alcohol and Drugs, 2018, Vol. 79(6), pp. 816–825</p></div></div>
+                <div class="panel news" id="sunday_alcohol_crime-n" hidden><div class="text long"><h4>일요일 술 판매 허용하자 일요일 밤 범죄 늘었다</h4><p class="lead">미국 일부 주에서 일요일 술 판매를 허용한 뒤 일요일 밤 범죄가 늘었다. 다만 일주일 전체 범죄가 늘었다는 증거는 없었다.</p><dl class="facts"><div><dt>자료</dt><dd>미국 연방수사국 범죄자료(NIBRS) 2000~2010년</dd></div><div><dt>비교</dt><dd>판매를 허용한 3개 주와 금지한 4개 주</dd></div><div><dt>시간대</dt><dd>일요일 오후 6시~월요일 오전 6시</dd></div></dl><h5>폭력 16%, 재산범죄 20% 늘어</h5><p>일요일 술 판매를 허용한 주에서는 일요일 밤 폭력범죄가 16.3%, 재산범죄가 20.1% 늘었다. 폭행과 절도, 기물파손이 함께 늘었다. 강도와 성범죄, 침입절도, 차량절도에서는 뚜렷한 변화가 없었다.</p><figure class="fig"><figcaption>일요일 밤 범죄는 늘었지만 일주일 전체로는 뚜렷하지 않았다<small>금지를 유지한 주와 견준 범죄 건수의 변화, %</small></figcaption><div class="r"><span>일요일 밤 폭력</span><div class="t"><i class="g z" style="left:23.08%"></i><i class="g" style="left:53.85%"></i><i class="g" style="left:84.62%"></i><i class="c" style="left:33.03%;width:30.25%"></i><i class="d" style="left:48.15%"></i></div><b>+16.3%</b></div><div class="r"><span>일요일 밤 재산</span><div class="t"><i class="g z" style="left:23.08%"></i><i class="g" style="left:53.85%"></i><i class="g" style="left:84.62%"></i><i class="c" style="left:30.19%;width:47.62%"></i><i class="d" style="left:54.00%"></i></div><b>+20.1%</b></div><div class="r"><span>일요일 밤 폭행</span><div class="t"><i class="g z" style="left:23.08%"></i><i class="g" style="left:53.85%"></i><i class="g" style="left:84.62%"></i><i class="c" style="left:28.97%;width:29.75%"></i><i class="d" style="left:43.85%"></i></div><b>+13.5%</b></div><div class="r"><span>일요일 밤 절도</span><div class="t"><i class="g z" style="left:23.08%"></i><i class="g" style="left:53.85%"></i><i class="g" style="left:84.62%"></i><i class="c" style="left:37.04%;width:54.84%"></i><i class="d" style="left:64.46%"></i></div><b>+26.9%</b></div><div class="r"><span>모든 요일 폭력</span><div class="t"><i class="g z" style="left:23.08%"></i><i class="g" style="left:53.85%"></i><i class="g" style="left:84.62%"></i><i class="c" style="left:7.20%;width:18.83%"></i><i class="d o" style="left:16.62%"></i></div><b>−4.2%</b></div><div class="r"><span>모든 요일 재산</span><div class="t"><i class="g z" style="left:23.08%"></i><i class="g" style="left:53.85%"></i><i class="g" style="left:84.62%"></i><i class="c" style="left:11.50%;width:26.54%"></i><i class="d o" style="left:24.77%"></i></div><b>+1.1%</b></div><div class="r ax"><span></span><div class="t"><em style="left:23.08%">0</em><em style="left:53.85%">20</em><em style="left:84.62%">40</em></div><b></b></div><p class="fn">가로선은 95% 신뢰구간(논문의 한계효과 표준오차를 비율로 환산한 근사값). 빈 점은 5% 수준에서 유의하지 않은 값이다.<br>자료: 논문 표 2, 표 3, 포아송 모형 · <a href="figures/sunday_alcohol_crime.png">그림 파일</a></p></figure><h5>일주일 전체로는 뚜렷한 변화 없어</h5><p>모든 요일을 합치면 폭력범죄와 재산범죄 모두 유의한 변화가 없었다. 월요일과 토요일의 폭력범죄는 오히려 줄었다.</p><h5>어떻게 비교했나</h5><p>콜로라도·델라웨어·매사추세츠의 변화를 금지를 유지한 4개 주와 견줬다. 술과 관련이 적은 사기·위조 범죄에서는 변화가 나타나지 않아, 다른 요인 때문일 가능성을 줄였다.</p><h5>주의할 점</h5><p>분석 대상은 7개 주의 일부 경찰서다. 술집과 식당에서 일어난 범죄, 21세 미만의 범죄는 빠졌다. 다른 지역이나 나라에서도 같다고 볼 수는 없다.</p><div class="tw"><table><caption>주요 수치</caption><thead><tr><th scope="col">범죄 유형</th><th scope="col">변화율</th><th scope="col">발생률비</th><th scope="col">원문</th></tr></thead><tbody><tr><th scope="row">일요일 밤 폭력범죄</th><td>+16.3%</td><td>1.163</td><td>표 2</td></tr><tr><th scope="row">일요일 밤 재산범죄</th><td>+20.1%</td><td>1.201</td><td>표 2</td></tr><tr><th scope="row">일요일 밤 폭행</th><td>+13.5%</td><td>1.135</td><td>표 2</td></tr><tr><th scope="row">일요일 밤 절도</th><td>+26.9%</td><td>1.269</td><td>표 2</td></tr><tr><th scope="row">일요일 밤 기물파손</th><td>+29.0%</td><td>1.290</td><td>표 2</td></tr><tr><th scope="row">모든 요일 폭력범죄</th><td>유의하지 않음</td><td>0.958</td><td>표 3</td></tr><tr><th scope="row">모든 요일 재산범죄</th><td>유의하지 않음</td><td>1.011</td><td>표 3</td></tr></tbody></table></div><p class="fn">포아송 모형. 음이항 모형에서도 일요일 밤 폭력범죄는 16.0%, 재산범죄는 22.6% 늘어 비슷했다.</p><p class="src">원 논문: Baris K. Yörük and Jungtaek Lee, Did Legalization of Sunday Alcohol Sales Increase Crime in the United States? Evidence from Seven States, Journal of Studies on Alcohol and Drugs, 2018, Vol. 79(6), pp. 816–825<br>이 글 주소: https://jl422394.github.io/#sunday_alcohol_crime</p></div></div>
             </div>
         </div>
     </div>
@@ -328,23 +345,23 @@
     <!-- KIRI Reports -->
     <div class="pub-category">
         <div class="kiri-section">
-            <h3 id="kiri">Korea Insurance Research Institute (KIRI) Publications <span>2015&ndash;2018</span></h3>
+            <h3 id="kiri" lang="ko">보험연구원 보고서 <span>2015~2018년</span></h3>
             <p style="font-size: 0.9rem; color: var(--text-light); margin-bottom: 1rem;">
-                Research reports and policy briefs produced during tenure as Research Fellow at KIRI (Sep 2015 &ndash; Aug 2018).
+                보험연구원 연구위원으로 일할 때(2015년 9월~2018년 8월) 쓴 보고서와 발표다.
             </p>
 
-            <h4 style="font-size:0.95rem; color:var(--navy); margin-bottom:0.8rem; margin-top:0.5rem;">Research Reports</h4>
+            <h4 style="font-size:0.95rem; color:var(--navy); margin-bottom:0.8rem; margin-top:0.5rem;">연구보고서</h4>
 
             <div class="kiri-item">
                 <div class="kiri-title">&#51221;&#49888;&#51656;&#54872; &#50948;&#54744;&#48372;&#51109; &#44053;&#54868; &#48169;&#50504;</div>
                 <div class="kiri-detail"><span class="me">&#51060;&#51221;&#53469;</span>, &#51076;&#53468;&#51456;, &#44608;&#46041;&#44216; &middot; &#50672;&#44396;&#48372;&#44256;&#49436; 2018-10, 103p, 2018.07</div>
-                <div class="pub-summary" style="margin-top:0.4rem;">Analyzes mental illness prevalence (25.4% of adults) and proposes strategies for strengthening risk coverage in both public and private insurance sectors.</div>
+                <div class="pub-summary" style="margin-top:0.4rem;">정신질환 유병 실태(성인의 25.4%)를 분석하고 공·사 보험의 보장을 강화하는 방안을 제시한다.</div>
             </div>
 
             <div class="kiri-item">
                 <div class="kiri-title">&#44397;&#48124;&#44148;&#44053;&#48372;&#54744; &#48372;&#51109;&#47456; &#51064;&#49345; &#51221;&#52293; &#54217;&#44032;: DSGE &#51217;&#44540;&#48277;</div>
                 <div class="kiri-detail">&#51076;&#53468;&#51456;, <span class="me">&#51060;&#51221;&#53469;</span>, &#44608;&#54812;&#46976; &middot; &#51221;&#52293;/&#44221;&#50689;&#48372;&#44256;&#49436;, 2016.11</div>
-                <div class="pub-summary" style="margin-top:0.4rem;">Uses DSGE modeling to evaluate macroeconomic impacts of raising national health insurance coverage from 65% toward the 70% target.</div>
+                <div class="pub-summary" style="margin-top:0.4rem;">국민건강보험 보장률을 65%에서 목표인 70%로 높일 때의 거시경제 효과를 DSGE 모형으로 평가한다.</div>
             </div>
 
             <h4 style="font-size:0.95rem; color:var(--navy); margin-bottom:0.8rem; margin-top:1.5rem;">KIRI &#47532;&#54252;&#53944; &#51060;&#49800; &#48516;&#49437;</h4>
@@ -380,94 +397,77 @@
 
     <!-- Working Papers -->
     <div class="pub-category">
-        <h3 id="wp">Working Papers &amp; Work in Progress</h3>
-        <p style="color: var(--text-light); font-size: 0.85rem; margin-top: -0.3rem; margin-bottom: 1rem; font-style: italic;">* Titles indicate research topics, not final paper titles.</p>
+        <h3 id="wp" lang="ko">진행 중인 연구 <span>Working Papers</span></h3>
+        <p class="wpn" lang="ko">심사 중이거나 작성 중인 연구다. 제목과 결과는 바뀔 수 있다.</p>
 
-        <div class="working-paper">
-            <div class="wp-title">Fewer Hours, Less Pay: Job Satisfaction and Organizational Commitment after South Korea&rsquo;s 52-Hour Cap</div>
-            <div class="pub-authors"><span class="me">Jungtaek Lee</span></div>
-            <div class="pub-summary">Exploits the staggered, firm-size-based rollout of South Korea&rsquo;s 52-hour statutory workweek cap in the Korean Labor and Income Panel Study (KLIPS, waves 17&ndash;27, 2014&ndash;2024) to estimate its effect on job satisfaction and organizational commitment. Uses staggered difference-in-differences estimators robust to heterogeneous treatment timing, and traces the trade-off between reduced hours and lower earnings.</div>
-            <span class="wp-status">Under Review</span>
-            <span class="pub-tag tag-labor">Labor Economics</span>
-            <span class="pub-tag tag-policy">Public Policy</span>
+        <div class="working-paper" id="wp-cb">
+            <div class="pub-title ko" lang="ko">공공부문 단체교섭 개혁과 교육구의 복리후생 지출: 위스콘신주와 아이오와주의 실증 근거</div>
+            <div class="en-title">Public-Sector Bargaining Reform and School District Benefit Spending: Evidence from Wisconsin and Iowa</div>
+            <div class="pub-authors" lang="ko"><span class="me">이정택</span> <span class="wp-status">심사 중</span></div>
+            <p class="wp-sum" lang="ko">두 주는 모두 공공부문 단체교섭을 기본급으로 제한했지만, 직원에게 연금 보험료의 절반을 내게 한 곳은 위스콘신뿐이다. 단체협약 적용률은 위스콘신에서 24%포인트, 아이오와에서 13%포인트 낮아졌다. 교육구의 복리후생 지출은 위스콘신에서 급여 100달러당 약 13달러 줄었고(10% 수준에서 유의), 아이오와에서는 3년 안에 뚜렷한 변화가 없었다. 임금과 퇴직에서는 두 주 모두 유의한 변화가 확인되지 않았다. 복리후생 절감은 교섭을 제한하는 것보다 비용을 누가 부담하는지에 더 달려 있을 수 있음을 보여준다. 다만 연금 조항의 효과만 따로 떼어 낼 수는 없다.</p>
         </div>
-
-        <div class="working-paper">
-            <div class="wp-title">Korean Identity, Foreign Heritage Identity, and Academic Outcomes in Multicultural Adolescents</div>
-            <div class="pub-authors"><span class="me">Jungtaek Lee</span> and Sehwang Park</div>
-            <div class="pub-summary">Uses the Multicultural Adolescents Panel Study (MAPS, Cohort 2, Waves 1&ndash;6) to separate the roles of Korean national identity and foreign heritage identity in shaping academic achievement among multicultural adolescents in South Korea. Employs panel instrumental-variable methods with Anderson&ndash;Rubin weak-instrument-robust inference and Conley plausibly-exogenous sensitivity analysis.</div>
-            <span class="wp-status">Working Paper</span>
-            <span class="pub-tag tag-education">Education</span>
-            <span class="pub-tag tag-labor">Labor Economics</span>
+        <div class="working-paper" id="wp-h52">
+            <div class="pub-title ko" lang="ko">줄어든 근로시간, 줄어든 임금: 주 52시간 상한 이후의 직무만족과 조직몰입</div>
+            <div class="en-title">Fewer Hours, Less Pay: Job Satisfaction and Organizational Commitment after South Korea’s 52-Hour Cap</div>
+            <div class="pub-authors" lang="ko"><span class="me">이정택</span> <span class="wp-status">심사 중</span></div>
+            <p class="wp-sum" lang="ko">한국노동패널 2014~2024년 자료로 주 52시간 상한의 영향을 살핀다. 52시간을 넘겨 일하던 근로자는 같은 규모 기업의 다른 근로자와 견줘 주당 근로시간이 7.9시간, 월 초과근로수당이 약 11만 6천 원 줄었다. 근로시간 만족도는 올랐지만 전반적인 직무만족과 조직몰입에서는 유의한 변화가 나타나지 않았다.</p>
         </div>
-
-        <div class="working-paper">
-            <div class="wp-title">Voluntary Turnover and the Federal On-site Work Mandate across Federal, State, and Local Governments</div>
-            <div class="pub-authors"><span class="me">Jungtaek Lee</span></div>
-            <div class="pub-summary">Uses the 2025 federal return-to-office executive order as a natural experiment in Current Population Survey (CPS) data to estimate its effect on voluntary turnover. Event-study estimates reveal a two-month-lagged rise in departures, with spillover turnover among state and local employees not directly targeted by the mandate.</div>
-            <span class="wp-status">Under Review</span>
-            <span class="pub-tag tag-labor">Labor Economics</span>
-            <span class="pub-tag tag-policy">Public Policy</span>
+        <div class="working-paper" id="wp-rto">
+            <div class="pub-title ko" lang="ko">연방정부의 사무실 복귀 의무화와 인력 안정성</div>
+            <div class="en-title">Assessing the Relationship between the Federal Return-to-Office Mandate and Workforce Stability</div>
+            <div class="pub-authors" lang="ko">정재희 · <span class="me">이정택</span> <span class="wp-status">심사 중</span></div>
+            <p class="wp-sum" lang="ko">2025년 미국 연방정부의 사무실 복귀 의무화 뒤 실제 이직이 늘었는지 살핀다. 2023년 1월~2026년 1월 미국 인구동향조사에서 연방 공무원의 원격근무는 민간보다 약 14%포인트 더 줄었다. 자발적 이직의 증가는 통계적으로 유의하지 않았다.</p>
         </div>
-
-        <div class="working-paper">
-            <div class="wp-title">Fringe Benefit Satisfaction, Remote Work Access, and Employee Retention: Exploring Sectoral Variations</div>
-            <div class="pub-authors"><span class="me">Jungtaek Lee</span></div>
-            <div class="pub-summary">Analyzes nationally representative General Social Survey (GSS) data from 2002&ndash;2024 to examine how fringe benefit satisfaction and remote work access relate to job satisfaction and turnover intention across the private, public, and nonprofit sectors, finding weaker associations in the public sector.</div>
-            <span class="wp-status">Under Review</span>
-            <span class="pub-tag tag-labor">Labor Economics</span>
+        <div class="working-paper" id="wp-hr">
+            <div class="pub-title ko" lang="ko">인적자원 유인책이 직무만족과 이직의도에 미치는 영향: 복리후생과 원격근무</div>
+            <div class="en-title">The Effects of HR Inducements on Job Satisfaction and Turnover Intention</div>
+            <div class="pub-authors" lang="ko">정재희 · <span class="me">이정택</span> <span class="wp-status">심사 중</span></div>
+            <p class="wp-sum" lang="ko">2002~2024년 미국 종합사회조사로 복리후생의 질과 원격근무가 민간·공공·비영리 부문에서 다르게 작용하는지 살핀다. 공공부문에서는 복리후생의 질이 높을수록 이직의도가 높은 관련이 나타났고, 원격근무의 긍정적 관련은 비영리 부문에서 두드러졌다.</p>
         </div>
-
-        <div class="working-paper">
-            <div class="wp-title">When Women Earn More: Childbirth and the Retraditionalization of Female-Breadwinner Couples</div>
-            <div class="pub-authors"><span class="me">Jungtaek Lee</span></div>
-            <div class="pub-summary">Using 27 waves of matched couple data from the Korean Labor and Income Panel Study (KLIPS), estimates event-study models of earnings around first birth by couples&rsquo; pre-birth breadwinner arrangement. Finds that even female-breadwinner couples shift toward a conventional gendered earnings order after childbirth, driven largely by husbands&rsquo; pronounced earnings gains.</div>
-            <span class="wp-status">Working Paper</span>
-            <span class="pub-tag tag-labor">Labor Economics</span>
-            <span class="pub-tag tag-social">Social Connectedness</span>
+        <div class="working-paper" id="wp-bic">
+            <div class="pub-title ko" lang="ko">이중문화 정체성과 학업 자아개념: 한국 국제결혼 가정의 실증 근거</div>
+            <div class="en-title">Bicultural Identity and Academic Self-Concept: Evidence from Korea’s Mixed-Nationality Families</div>
+            <div class="pub-authors" lang="ko"><span class="me">이정택</span> · 박세황 <span class="wp-status">작성 중</span></div>
+            <p class="wp-sum" lang="ko">다문화청소년패널조사 2019~2024년 자료로 한국인으로서의 정체성과 외국 출신 부모 문화와의 유대가 학업 자아개념과 어떻게 관련되는지 살핀다. 두 정체성은 모두 학업 자아개념과 긍정적으로 관련됐고, 둘 다 높은 청소년의 자아개념이 가장 높았다.</p>
         </div>
-
-        <div class="working-paper">
-            <div class="wp-title">The Effect of Basic Pension on Suicide Rate</div>
-            <div class="pub-authors"><span class="me">Jungtaek Lee</span></div>
-            <div class="pub-summary">Examines whether the introduction of basic pension reduces suicide rates among older adults, using a difference-in-differences design that accounts for treatment intensity variation.</div>
-            <span class="wp-status">Working Paper</span>
-            <span class="pub-tag tag-policy">Public Policy</span>
-            <span class="pub-tag tag-health">Health Economics</span>
+        <div class="working-paper" id="wp-bw">
+            <div class="pub-title ko" lang="ko">여성이 더 벌 때: 출산과 여성 생계부양 부부의 전통적 성별 분업 회귀</div>
+            <div class="en-title">When Women Earn More: Childbirth and the Retraditionalization of Female-Breadwinner Couples</div>
+            <div class="pub-authors" lang="ko">김주연 · <span class="me">이정택</span> <span class="wp-status">수정 중</span></div>
+            <p class="wp-sum" lang="ko">한국노동패널의 부부 자료로 첫 출산 전후 아내와 남편의 소득이 어떻게 달라지는지 살핀다. 출산 전에 아내가 더 벌던 부부와 남편이 더 벌던 부부를 비교한다.</p>
         </div>
-
-        <div class="working-paper">
-            <div class="wp-title">The Effect of Medigap on Healthcare Utilization During and After COVID-19</div>
-            <div class="pub-authors"><span class="me">Jungtaek Lee</span></div>
-            <div class="pub-summary">Investigates the role of supplemental insurance (Medigap) in healthcare resilience during the pandemic, using a diff-in-discontinuity design exploiting the Medicare eligibility threshold at age 65. Analyzes heterogeneous recovery patterns by income, race, and gender.</div>
-            <span class="wp-status">In Progress</span>
-            <span class="pub-tag tag-health">Health Economics</span>
+        <div class="working-paper" id="wp-sui">
+            <div class="pub-title ko" lang="ko">기초연금과 노인 자살: 한국의 실증 근거</div>
+            <div class="en-title">The Role of Basic Pension in Reducing Suicide Among Older Adults: Evidence from Korea</div>
+            <div class="pub-authors" lang="ko"><span class="me">이정택</span> <span class="wp-status">수정 중</span></div>
+            <p class="wp-sum" lang="ko">사망원인통계로 기초연금의 도입과 2014년 확대가 노인 자살률에 미친 영향을 분석한다.</p>
         </div>
-
-<div class="working-paper">
-            <div class="wp-title">Health Insurance and Wages</div>
-            <div class="pub-authors"><span class="me">Jungtaek Lee</span></div>
-            <div class="pub-summary">Examines the relationship between employer-provided health insurance and wage determination in the U.S. labor market.</div>
-            <span class="wp-status">In Progress</span>
-            <span class="pub-tag tag-labor">Labor Economics</span>
-            <span class="pub-tag tag-health">Health Economics</span>
+        <div class="working-paper" id="wp-hiw">
+            <div class="pub-title ko" lang="ko">근로자는 임금과 건강보험을 맞바꾸는가? 피부양자 보장을 이용한 근거, 2010~2024년</div>
+            <div class="en-title">Do Workers Trade Wages for Health Insurance? Evidence from Dependent Coverage, 2010–2024</div>
+            <div class="pub-authors" lang="ko">박민선 · <span class="me">이정택</span> <span class="wp-status">작성 중</span></div>
+            <p class="wp-sum" lang="ko">미국 인구동향조사로 회사가 건강보험료를 내 주는 대신 임금이 낮아지는지 분석한다. 보험료를 회사가 전부 내는 경우와 일부만 내는 경우를 나눠 본다.</p>
         </div>
-
-        <div class="working-paper">
-            <div class="wp-title">Collective Bargaining</div>
-            <div class="pub-authors"><span class="me">Jungtaek Lee</span></div>
-            <div class="pub-summary">Examines how state-level collective bargaining protections shape public-sector worker outcomes, including turnover and bargaining power.</div>
-            <span class="wp-status">In Progress</span>
-            <span class="pub-tag tag-labor">Labor Economics</span>
+        <div class="working-paper" id="wp-mg">
+            <div class="pub-title ko" lang="ko">메디갭이 코로나19 전후 의료이용에 미친 영향</div>
+            <div class="en-title">The Effect of Medigap on Healthcare Utilization During and After COVID-19</div>
+            <div class="pub-authors" lang="ko"><span class="me">이정택</span> <span class="wp-status">작성 중</span></div>
+            <p class="wp-sum" lang="ko">미국의 메디케어 보충보험(메디갭)이 코로나19 유행기와 그 이후의 의료이용 회복에 어떤 역할을 했는지 살핀다.</p>
         </div>
-
-</div>
+    </div>
 </section>
 
-<!-- Photo Divider -->
-<div class="photo-divider">
-    <div class="divider-quote">&ldquo;Understanding the causal effects of public policies on individual well-being&rdquo;</div>
-</div>
+<section class="photo-divider map" id="map" lang="ko">
+    <h2>연구 지도</h2>
+    <p class="map-lead">제도와 환경이 바뀔 때 사람들의 건강과 일, 관계는 어떻게 달라지는가. 다섯 갈래의 연구가 이 물음으로 이어진다.</p>
+    <div class="mg mh" aria-hidden="true"><span></span><span class="c0">2018~2021</span><span class="c1">2022~2024</span><span class="c2">2025~2026</span><span class="c3">진행 중</span><span class="c4">앞으로</span></div>
+    <div class="mg mr"><div class="mn"><h3>건강보험과 보건정책</h3><p>보장이 바뀌면 진료와 건강은 어떻게 달라지나</p></div><div class="mc c0"><b>2018~2021</b><ul><li><a href="#insurance_risky_behaviors">건강보험과 흡연·음주</a> <small>2018</small></li><li><a href="#sunday_alcohol_crime">일요일 주류 판매와 범죄</a> <small>2018</small></li><li><a href="#insurance_mental_health">건강보험과 청년 정신건강 진료</a> <small>2020</small></li></ul></div><div class="mc c1"><b>2022~2024</b><ul><li><a href="#insurance_functional_limitation">65세 건강보험과 기능 제한 노인</a> <small>2022</small></li><li><a href="#medicare_self_rated_health">메디케어와 주관적 건강</a> <small>2023</small></li><li><a href="#phi_mers">메르스와 민간보험 가입자의 진료</a> <small>2023</small></li><li><a href="#mask_wearing">마스크 의무와 착용</a> <small>2023</small></li></ul></div><div class="mc c2"><b>2025~2026</b><ul><li><a href="issues/silson5/">5세대 실손보험 전환의 손익</a> <small>2026</small></li></ul></div><div class="mc c3"><b>진행 중</b><ul><li><a href="#conference">실손보험과 코로나 이후 진료 회복</a></li><li><a href="#wp-mg">메디갭과 코로나 전후 의료이용</a></li></ul></div><div class="mc c4"><b>앞으로</b><ul><li>비급여 진료와 병원의 가격</li></ul></div></div>
+    <div class="mg mr"><div class="mn"><h3>노후소득과 사회보장</h3><p>소득 지원은 노년의 삶을 어떻게 바꾸나</p></div><div class="mc c0"><b>2018~2021</b><ul><li><a href="#retirement_health">은퇴와 건강</a> <small>2018</small></li><li><a href="#basic_livelihood_reform">기초생활보장 확대의 거시효과</a> <small>2021</small></li></ul></div><div class="mc c1 no"><b>2022~2024</b></div><div class="mc c2"><b>2025~2026</b><ul><li><a href="#basic_pension_isolation">기초연금과 사회적 고립</a> <small>2026</small></li></ul></div><div class="mc c3"><b>진행 중</b><ul><li><a href="#wp-sui">기초연금과 노인 자살</a></li></ul></div><div class="mc c4"><b>앞으로</b><ul><li>노후소득 보장과 정신건강</li></ul></div></div>
+    <div class="mg mr"><div class="mn"><h3>사회적 관계와 마음 건강</h3><p>만남과 외로움은 건강에 어떤 의미인가</p></div><div class="mc c0"><b>2018~2021</b><ul><li><a href="#living_arrangements_cognitive">혼자 사는 노인의 인지기능</a> <small>2018</small></li></ul></div><div class="mc c1"><b>2022~2024</b><ul><li><a href="#depression_cognitive">우울감과 인지기능</a> <small>2022</small></li><li><a href="#vaccination_isolation">백신 접종과 사회적 고립</a> <small>2023</small></li><li><a href="#social_cognitive">만남과 인지기능</a> <small>2023</small></li><li><a href="#social_connectedness_depression">외로움과 우울</a> <small>2024</small></li></ul></div><div class="mc c2 no"><b>2025~2026</b></div><div class="mc c3 no"><b>진행 중</b></div><div class="mc c4"><b>앞으로</b><ul><li>쉼과 건강</li></ul></div></div>
+    <div class="mg mr"><div class="mn"><h3>일하는 방식과 노동정책</h3><p>일의 규칙이 바뀌면 일하는 사람은 어떻게 되나</p></div><div class="mc c0 no pre"><b>2018~2021</b></div><div class="mc c1"><b>2022~2024</b><ul><li><a href="#remote_work_distress">재택근무와 심리적 고통</a> <small>2024</small></li></ul></div><div class="mc c2"><b>2025~2026</b><ul><li><a href="#remote_work_union">재택근무와 노조의 교섭력</a> <small>2026</small></li></ul></div><div class="mc c3"><b>진행 중</b><ul><li><a href="#wp-h52">주 52시간 상한과 직무만족</a></li><li><a href="#wp-cb">단체교섭 개혁과 복리후생</a></li><li><a href="#wp-rto">사무실 복귀 의무화와 이직</a></li><li><a href="#wp-hr">복리후생·원격근무와 이직의도</a></li><li><a href="#wp-hiw">건강보험과 임금</a></li></ul></div><div class="mc c4"><b>앞으로</b><ul><li>인공지능과 노동시장</li></ul></div></div>
+    <div class="mg mr"><div class="mn"><h3>가족과 다음 세대</h3><p>돌봄과 정체성은 기회를 어떻게 나누나</p></div><div class="mc c0 no pre"><b>2018~2021</b></div><div class="mc c1"><b>2022~2024</b><ul><li><a href="#childcare_women_labor">코로나 돌봄과 여성 일자리</a> <small>2022</small></li></ul></div><div class="mc c2"><b>2025~2026</b><ul><li><a href="#bullying_college_aspirations">다문화 청소년의 괴롭힘과 진학 희망</a> <small>2026</small></li></ul></div><div class="mc c3"><b>진행 중</b><ul><li><a href="#wp-bw">출산과 부부의 소득</a></li><li><a href="#wp-bic">이중문화 정체성과 학업</a></li></ul></div><div class="mc c4"><b>앞으로</b><ul><li>부모가 된 뒤의 건강과 삶의 만족</li></ul></div></div>
+    <p class="map-key"><i></i>발표 <i class="w"></i>진행 중 <i class="f"></i>앞으로의 관심. 제목을 누르면 해당 연구로 간다.</p>
+</section>
 
 <!-- Experience & Education -->
 <section id="experience">
@@ -533,7 +533,7 @@
 
 <!-- Conference Presentations -->
 <section>
-    <h2>Conference Presentations</h2>
+    <h2 id="conference">Conference Presentations</h2>
     <div class="section-line"></div>
     <div class="service-item">
         <span class="role">Korea Health Panel Conference (&#54620;&#44397;&#51032;&#47308;&#54056;&#45328; &#54617;&#49696;&#45824;&#54924;)</span><br>
