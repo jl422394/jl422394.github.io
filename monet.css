@@ -277,3 +277,6 @@ button.copy{font-size:.86rem;padding:5px 16px}
 .ask button{font:inherit;font-size:1rem;padding:11px 22px;cursor:pointer;border:1px solid #ecd99c;background:#ecd99c;color:#16302f;font-weight:600}.ask button+button{background:none;color:#ecd99c;font-weight:400}.ask button:hover{filter:brightness(1.08)}
 .ask-note{font-size:.88rem;line-height:1.7;color:#c5d4ce;margin-top:12px}
 @media(max-width:800px){.ask .two{grid-template-columns:1fr}.ask button{width:100%}}
+
+/* 좁은 휴대폰: 메뉴 여섯 개가 한 줄에 */
+@media(max-width:480px){.nav-inner{padding:0 18px}.nav-links{gap:0;width:100%;justify-content:space-between}.nav-links a{font-size:.92rem}}
