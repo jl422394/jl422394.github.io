@@ -244,3 +244,9 @@ button.copy{font-size:.86rem;padding:5px 16px}
 @media(max-width:800px){.noon,.noon:has(+#issues){height:300px;background-position:bottom,top,68% 60%}}
 .noon+#publications,#publications{border-top:0}
 #publications{margin-top:-2px}
+
+/* 연구 지도 위: 직접 찍은 요세미티 사진을 다시 칠한 그림 */
+.valley{height:min(50vw,760px);margin-top:-2px;background:linear-gradient(0deg,rgb(219,230,222),rgba(219,230,222,.7) 30%,rgba(219,230,222,0)) bottom/100% 20% no-repeat,linear-gradient(180deg,rgb(219,230,222),rgba(219,230,222,.7) 30%,rgba(219,230,222,0)) top/100% 26% no-repeat,url(valley.jpg) center 70%/cover}
+.valley+.map.photo-divider{margin-top:-2px;padding-top:36px}
+#publications{padding-bottom:70px}
+@media(max-width:800px){.valley{height:320px;background-position:bottom,top,72% 70%}}
