@@ -100,12 +100,12 @@ section,#issues{max-width:none;margin:0;padding-left:max(24px,calc(50% - 516px))
 #about{background:linear-gradient(#f3f7fa,rgba(243,247,250,.84) 160px),url(mist.jpg) center top/1920px auto}
 .plate{background:linear-gradient(rgba(243,247,250,.8),#f3f7fa),url(mist.jpg) center top/1920px auto}
 #about{padding-bottom:84px}
-.noon{height:min(46vw,520px);background:url(noon.jpg) center bottom/cover}
-#issues{background:#0f6f9a url(pool.jpg) center top/cover;padding-top:56px;padding-bottom:76px}
+.noon{height:min(46vw,520px);background:none center bottom/cover}
+#issues{background:#0f6f9a none center top/cover;padding-top:56px;padding-bottom:76px}
 .issue{color:#e2f0f6}.issue .date,.issue .note{color:#c9e3ee}.issue+.issue{border-color:rgba(255,255,255,.3)}
 #publications{background:linear-gradient(180deg,#eef7fa 0,#fbfdfd 26%,#fbfdfc 70%,#eef3ec 100%);padding-bottom:70px}
 .pub-category h3{border-bottom:2px solid #1a82ab}
-.photo-divider{position:relative;margin:0;padding:0;height:min(40vw,600px);background:url(evening.jpg) center/cover}
+.photo-divider{position:relative;margin:0;padding:0;height:min(40vw,600px);background:none center/cover}
 .divider-quote{position:absolute;left:73.6%;width:18%;top:20%;padding:0;text-align:left;font-size:clamp(1rem,1.75vw,1.7rem);line-height:1.35;color:#2b3a3c}
 .photo-divider~section{background:#e6ece5}
 #experience{background:linear-gradient(100deg,transparent 58%,rgba(246,229,170,.5) 58.1%,rgba(246,229,170,.5) 76%,transparent 76.1%,transparent 78%,rgba(246,229,170,.5) 78.1%,rgba(246,229,170,.5) 92%,transparent 92.1%),#e6ece5}
@@ -113,7 +113,7 @@ section,#issues{max-width:none;margin:0;padding-left:max(24px,calc(50% - 516px))
 #teaching{padding-bottom:84px}
 .contact-section{margin:0;padding:72px 24px;background:linear-gradient(#16302f,rgba(22,48,47,0)) top/100% 200px no-repeat,linear-gradient(100deg,transparent 58%,rgba(240,221,160,.13) 58.1%,rgba(240,221,160,.13) 76%,transparent 76.1%,transparent 78%,rgba(240,221,160,.13) 78.1%,rgba(240,221,160,.13) 92%,transparent 92.1%),#16302f}
 .contact-section h2{font-size:2.6rem}.contact-card .label{color:#e9d79a}
-@media(max-width:800px){.noon{height:240px}.photo-divider{height:auto;padding-top:250px;background:#2c3442 url(evening.jpg) 12% top/auto 250px no-repeat}
+@media(max-width:800px){.noon{height:240px}.photo-divider{height:auto;padding-top:250px;background:#2c3442 none 12% top/auto 250px no-repeat}
 .divider-quote{position:static;width:auto;padding:20px 24px;font-size:1.15rem;color:#f0dda0}}
 
 /* 한 폭으로 이어지는 배경: 경계 없이 아침 → 한낮 → 저녁 → 밤 */
@@ -121,11 +121,11 @@ section,#issues{max-width:none;margin:0;padding-left:max(24px,calc(50% - 516px))
 .plate{background:linear-gradient(180deg,rgba(238,244,248,1) 0,rgba(238,244,248,.86) 18%,rgba(238,244,248,.5) 48%,rgba(238,244,248,.16) 76%,rgba(238,244,248,0) 100%) top/100% 120px no-repeat,linear-gradient(rgba(238,244,248,.72),rgba(238,244,248,.72)),url(mist.jpg) center top/1920px auto;padding-top:10px}
 .plate{background:rgb(238,244,248)}
 #about{background:linear-gradient(180deg,rgba(238,244,248,1) 0,rgba(238,244,248,.86) 18%,rgba(238,244,248,.5) 48%,rgba(238,244,248,.16) 76%,rgba(238,244,248,0) 100%) top/100% 260px no-repeat,linear-gradient(0deg,rgba(238,244,248,1) 0,rgba(238,244,248,.86) 18%,rgba(238,244,248,.5) 48%,rgba(238,244,248,.16) 76%,rgba(238,244,248,0) 100%) bottom/100% 420px no-repeat,linear-gradient(rgba(238,244,248,.7),rgba(238,244,248,.7)),url(mist.jpg) center/1920px auto;padding-bottom:20px}
-.noon{height:min(52vw,680px);background:linear-gradient(0deg,rgb(15,111,154),rgba(15,111,154,0)) bottom/100% 14% no-repeat,linear-gradient(180deg,rgba(238,244,248,1) 0,rgba(238,244,248,.86) 18%,rgba(238,244,248,.5) 48%,rgba(238,244,248,.16) 76%,rgba(238,244,248,0) 100%) top/100% 62% no-repeat,url(noon.jpg) center bottom/cover}
-#issues{background:linear-gradient(0deg,rgba(240,248,250,1) 0,rgba(240,248,250,.86) 18%,rgba(240,248,250,.5) 48%,rgba(240,248,250,.16) 76%,rgba(240,248,250,0) 100%) bottom/100% 240px no-repeat,#0f6f9a url(pool.jpg) center top/cover;padding-top:40px;padding-bottom:290px}
+.noon{height:min(52vw,680px);background:linear-gradient(0deg,rgb(15,111,154),rgba(15,111,154,0)) bottom/100% 14% no-repeat,linear-gradient(180deg,rgba(238,244,248,1) 0,rgba(238,244,248,.86) 18%,rgba(238,244,248,.5) 48%,rgba(238,244,248,.16) 76%,rgba(238,244,248,0) 100%) top/100% 62% no-repeat,none center bottom/cover}
+#issues{background:linear-gradient(0deg,rgba(240,248,250,1) 0,rgba(240,248,250,.86) 18%,rgba(240,248,250,.5) 48%,rgba(240,248,250,.16) 76%,rgba(240,248,250,0) 100%) bottom/100% 240px no-repeat,#0f6f9a none center top/cover;padding-top:40px;padding-bottom:290px}
 #publications{padding-top:20px;padding-bottom:180px;background:linear-gradient(180deg,rgba(240,248,250,1) 0,rgba(240,248,250,.86) 18%,rgba(240,248,250,.5) 48%,rgba(240,248,250,.16) 76%,rgba(240,248,250,0) 100%) top/100% 200px no-repeat,linear-gradient(180deg,rgba(240,248,250,0) 0,rgb(247,251,251) 1450px,rgba(247,251,251,0) 1460px) top/100% 1460px no-repeat,none center top/1900px auto no-repeat,linear-gradient(0deg,rgba(219,230,222,1) 0,rgba(219,230,222,.86) 18%,rgba(219,230,222,.5) 48%,rgba(219,230,222,.16) 76%,rgba(219,230,222,0) 100%) bottom/100% 1100px no-repeat,linear-gradient(104deg,transparent 54%,rgba(244,224,160,.34) 54.15%,rgba(244,224,160,.34) 71%,transparent 71.15%,transparent 73%,rgba(244,224,160,.34) 73.15%,rgba(244,224,160,.34) 88%,transparent 88.15%) bottom/100% 2000px no-repeat,rgb(247,251,251)}
 #publications{background:linear-gradient(180deg,rgba(240,248,250,1) 0,rgba(240,248,250,.86) 18%,rgba(240,248,250,.5) 48%,rgba(240,248,250,.16) 76%,rgba(240,248,250,0) 100%) top/100% 200px no-repeat,linear-gradient(180deg,rgba(247,251,251,0),rgb(247,251,251)) top/100% 1501px no-repeat,none center top/1900px 1500px no-repeat,linear-gradient(0deg,rgb(219,230,222),rgba(219,230,222,0) 320px,rgba(247,251,251,0) 900px,rgb(247,251,251)) bottom/100% 2000px no-repeat,linear-gradient(104deg,transparent 54%,rgba(244,224,160,.2) 54.15%,rgba(244,224,160,.2) 71%,transparent 71.15%,transparent 73%,rgba(244,224,160,.2) 73.15%,rgba(244,224,160,.2) 88%,transparent 88.15%) bottom/100% 2000px no-repeat,linear-gradient(rgb(247,251,251),rgb(247,251,251) calc(100% - 1900px),rgb(219,230,222))}
-.photo-divider{height:min(46vw,680px);background:linear-gradient(180deg,rgba(219,230,222,1) 0,rgba(219,230,222,.86) 18%,rgba(219,230,222,.5) 48%,rgba(219,230,222,.16) 76%,rgba(219,230,222,0) 100%) top/100% 46% no-repeat,linear-gradient(0deg,rgba(46,80,80,1) 0,rgba(46,80,80,.86) 18%,rgba(46,80,80,.5) 48%,rgba(46,80,80,.16) 76%,rgba(46,80,80,0) 100%) bottom/100% 30% no-repeat,url(evening.jpg) center/cover}
+.photo-divider{height:min(46vw,680px);background:linear-gradient(180deg,rgba(219,230,222,1) 0,rgba(219,230,222,.86) 18%,rgba(219,230,222,.5) 48%,rgba(219,230,222,.16) 76%,rgba(219,230,222,0) 100%) top/100% 46% no-repeat,linear-gradient(0deg,rgba(46,80,80,1) 0,rgba(46,80,80,.86) 18%,rgba(46,80,80,.5) 48%,rgba(46,80,80,.16) 76%,rgba(46,80,80,0) 100%) bottom/100% 30% no-repeat,none center/cover}
 .photo-divider{height:auto;aspect-ratio:2200/900}.divider-quote{left:74%;width:16.5%;top:27%}.hero{margin-bottom:-1px}.plate{position:relative}
 .photo-divider~section{background:rgb(40,71,72);color:#d9e4df}
 #experience{background:linear-gradient(0deg,rgb(40,71,72),rgba(40,71,72,0)) bottom/100% 320px no-repeat,linear-gradient(180deg,rgba(46,80,80,1) 0,rgba(46,80,80,.86) 18%,rgba(46,80,80,.5) 48%,rgba(46,80,80,.16) 76%,rgba(46,80,80,0) 100%) top/100% 220px no-repeat,linear-gradient(104deg,transparent 54%,rgba(244,224,160,.13) 54.15%,rgba(244,224,160,.13) 71%,transparent 71.15%,transparent 73%,rgba(244,224,160,.13) 73.15%,rgba(244,224,160,.13) 88%,transparent 88.15%),linear-gradient(rgb(46,80,80),rgb(40,71,72))}
@@ -136,7 +136,7 @@ section,#issues{max-width:none;margin:0;padding-left:max(24px,calc(50% - 516px))
 .photo-divider~section .service-item{border-color:rgba(255,255,255,.16)}
 .contact-section{padding-top:60px}
 @media(max-width:800px){.hero{height:52vh}.noon{height:320px}#issues{padding-bottom:230px}
-.photo-divider{aspect-ratio:auto;height:auto;padding-top:300px;background:linear-gradient(180deg,rgba(219,230,222,1) 0,rgba(219,230,222,.86) 18%,rgba(219,230,222,.5) 48%,rgba(219,230,222,.16) 76%,rgba(219,230,222,0) 100%) top/100% 120px no-repeat,linear-gradient(rgba(46,80,80,0) 170px,rgb(46,80,80) 290px),url(evening.jpg) 12% top/auto 340px no-repeat,rgb(46,80,80)}.divider-quote{width:auto;left:0;padding-top:0}}
+.photo-divider{aspect-ratio:auto;height:auto;padding-top:300px;background:linear-gradient(180deg,rgba(219,230,222,1) 0,rgba(219,230,222,.86) 18%,rgba(219,230,222,.5) 48%,rgba(219,230,222,.16) 76%,rgba(219,230,222,0) 100%) top/100% 120px no-repeat,linear-gradient(rgba(46,80,80,0) 170px,rgb(46,80,80) 290px),none 12% top/auto 340px no-repeat,rgb(46,80,80)}.divider-quote{width:auto;left:0;padding-top:0}}
 footer{background:#16302f;color:#9db3ab}
 
 /* 사진에서 온 배경: 그랜드 프리즈매틱의 결(국내 학술지 뒤), 티턴 능선(Contact) */
@@ -236,3 +236,10 @@ button.copy{font-size:.86rem;padding:5px 16px}
 .mc::after,.map-key i{box-sizing:border-box}.mc.pre::before{display:none}.map h2,#conference{scroll-margin-top:84px}#map{scroll-margin-top:0}
 .wp-status{font-size:.8rem;color:#0f6590;margin-left:10px}
 @media(max-width:800px){.mg.mh{display:none}.photo-divider.map{padding-bottom:230px;background:linear-gradient(rgb(219,230,222),rgb(230,238,233) 240px,rgb(230,238,233) calc(100% - 190px),rgb(46,80,80))}}
+
+/* 대문 아래: 늦은 오후의 바닷가 언덕 */
+.noon{height:min(46vw,660px);background:linear-gradient(0deg,rgb(240,248,250),rgba(240,248,250,.7) 30%,rgba(240,248,250,0)) bottom/100% 22% no-repeat,linear-gradient(180deg,rgb(238,244,248),rgba(238,244,248,.72) 30%,rgba(238,244,248,0)) top/100% 34% no-repeat,url(coast.jpg) center 60%/cover}
+.noon:has(+#issues){background:linear-gradient(0deg,rgb(47,78,88),rgba(47,78,88,0)) bottom/100% 24% no-repeat,linear-gradient(180deg,rgb(238,244,248),rgba(238,244,248,.72) 30%,rgba(238,244,248,0)) top/100% 34% no-repeat,url(coast.jpg) center 60%/cover}
+#issues{background:linear-gradient(0deg,rgb(240,248,250),rgba(240,248,250,.5) 48%,rgba(240,248,250,0)) bottom/100% 240px no-repeat,rgb(47,78,88)}
+@media(max-width:800px){.noon,.noon:has(+#issues){height:300px;background-position:bottom,top,68% 60%}}
+.noon+#publications,#publications{border-top:0}
