@@ -250,3 +250,17 @@ button.copy{font-size:.86rem;padding:5px 16px}
 .valley+.map.photo-divider{margin-top:-2px;padding-top:36px}
 #publications{padding-bottom:70px}
 @media(max-width:800px){.valley{height:320px;background-position:bottom,top,72% 70%}}
+
+/* 질문 남기기, Contact 국문 병기 */
+.askp{margin-top:18px;font-size:.95rem}.askp a{color:#0f6590;text-decoration:none;border-bottom:1px solid #8fb3c6;padding-bottom:2px}.askp a:hover{border-color:#0f6590}
+.contact-section h2 span{font-family:'Noto Serif KR',serif;font-size:.5em;margin-left:10px;color:#c5d4ce}.contact-card .label span{margin-left:6px}.kaddr{display:block;margin-top:8px;color:#c5d4ce}
+.ask{max-width:720px;margin:8px 0 64px;font-family:'Noto Serif KR',serif;scroll-margin-top:90px;text-align:left}
+.ask h3{font-size:1.35rem;color:#fff;margin:0 0 8px;font-weight:600}.ask-lead{font-size:1rem;line-height:1.8;color:#d9e4df;margin-bottom:22px;word-break:keep-all}
+.ask label{display:block;font-size:.9rem;color:#ecd99c;margin:16px 0 6px}
+.ask :is(input,select,textarea){width:100%;font:inherit;font-size:1rem;color:#fff;background:rgba(255,255,255,.07);border:0;border-bottom:1px solid #8fb0a8;border-radius:0;padding:10px 12px;line-height:1.6}
+.ask textarea{resize:vertical;min-height:150px}.ask select option,.ask optgroup{color:#1c2b3a;background:#fff}
+.ask :is(input,select,textarea,button):focus-visible{outline:2px solid #ecd99c;outline-offset:2px}
+.ask .two{display:grid;grid-template-columns:1fr 1fr;gap:0 24px}.ask-go{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.ask button{font:inherit;font-size:1rem;padding:11px 22px;cursor:pointer;border:1px solid #ecd99c;background:#ecd99c;color:#16302f;font-weight:600}.ask button+button{background:none;color:#ecd99c;font-weight:400}.ask button:hover{filter:brightness(1.08)}
+.ask-note{font-size:.88rem;line-height:1.7;color:#c5d4ce;margin-top:12px}
+@media(max-width:800px){.ask .two{grid-template-columns:1fr}.ask button{width:100%}}
