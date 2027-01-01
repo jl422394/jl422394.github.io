@@ -14,7 +14,7 @@
     <link rel="canonical" href="https://jl422394.github.io/">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Serif+KR:wght@400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="monet.css?v=4">
+    <link rel="stylesheet" href="monet.css?v=5">
 </head>
 <body>
 
@@ -643,6 +643,10 @@
 </footer>
 
 <script>
+const pubs=document.getElementById('publications');
+const focusOn=()=>{let n=0;pubs.querySelectorAll('.pub-item').forEach(x=>{const o=!!x.querySelector('.tab[aria-expanded=true]');x.classList.toggle('open',o);n+=o});pubs.classList.toggle('focus',n>0)};
+pubs.addEventListener('click',()=>focusOn());
+addEventListener('keydown',e=>{if(e.key==='Escape')pubs.querySelectorAll('.tab[aria-expanded=true]').forEach(t=>t.click())});
 const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 document.querySelectorAll('.more').forEach(m=>{
   const tabs=[...m.querySelectorAll('.tab')],panelOf=t=>document.getElementById(t.getAttribute('aria-controls'));
