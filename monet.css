@@ -28,6 +28,7 @@ section h2{font-size:2.2rem;font-weight:500;color:var(--ink)}
 .pub-category h3 span{font-size:1rem;color:var(--soft);font-weight:400;margin-left:8px}
 .pub-item,.working-paper{padding:24px 0;border-bottom:1px solid var(--line)}
 .pub-title,.wp-title{font-family:'Cormorant Garamond','Noto Serif KR',serif;font-size:1.32rem;font-weight:600;color:var(--ink);line-height:1.35}
+.pub-title .tr{font-family:'Noto Serif KR',serif;font-size:.95rem;font-weight:500;color:var(--soft,#5b6478);word-break:keep-all}
 .pub-title.ko{font-family:'Noto Serif KR',serif;font-size:1.08rem;line-height:1.55}
 .pub-authors,.pub-journal,.pub-summary{font-size:.87rem;color:var(--soft)}
 .pub-authors .me,.me{color:var(--ink);font-weight:600}
