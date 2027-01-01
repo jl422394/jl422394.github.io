@@ -245,11 +245,11 @@ button.copy{font-size:.86rem;padding:5px 16px}
 .noon+#publications,#publications{border-top:0}
 #publications{margin-top:-2px}
 
-/* 연구 지도 위: 직접 찍은 요세미티 사진을 다시 칠한 그림 */
-.valley{height:min(50vw,760px);margin-top:-2px;background:linear-gradient(0deg,rgb(219,230,222),rgba(219,230,222,.7) 30%,rgba(219,230,222,0)) bottom/100% 20% no-repeat,linear-gradient(180deg,rgb(219,230,222),rgba(219,230,222,.7) 30%,rgba(219,230,222,0)) top/100% 26% no-repeat,url(valley.jpg) center 70%/cover}
-.valley+.map.photo-divider{margin-top:-2px;padding-top:36px}
+/* 진행 중인 연구 위 삽화 */
+.desk{display:block;width:100%;height:auto;margin:72px 0 0}.desk+h3{margin-top:36px}
+.map.photo-divider{margin-top:0}
 #publications{padding-bottom:70px}
-@media(max-width:800px){.valley{height:320px;background-position:bottom,top,72% 70%}}
+@media(max-width:800px){.desk{margin-top:52px}}
 
 /* 질문 남기기, Contact 국문 병기 */
 .askp{margin-top:18px;font-size:.95rem}.askp a{color:#0f6590;text-decoration:none;border-bottom:1px solid #8fb3c6;padding-bottom:2px}.askp a:hover{border-color:#0f6590}
