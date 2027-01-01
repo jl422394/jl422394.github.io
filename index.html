@@ -14,14 +14,14 @@
     <link rel="canonical" href="https://jl422394.github.io/">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Serif+KR:wght@400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="monet.css">
+    <link rel="stylesheet" href="monet.css?v=2">
 </head>
 <body>
 
 <!-- Navigation -->
 <nav>
     <div class="nav-inner">
-        <div class="logo">Jungtaek Lee</div>
+        <div class="logo">Jungtaek Lee <span lang="ko">이정택</span></div>
         <div class="nav-links">
             <a href="#about">About</a>
             <a href="#issues">이슈분석</a>
@@ -34,23 +34,17 @@
 </nav>
 
 <!-- Hero -->
-<header class="hero">
-    <div class="hero-inner">
-        <div class="hero-profile">
-            <div>
-            <h1>Jungtaek Lee</h1>
-            <div class="subtitle">Applied Microeconomist &middot; Health &amp; Labor Economics</div>
-            <div class="affiliation">
-                Associate Professor, Department of Economics<br>
-                Dongguk University, Seoul
-            </div>
-            <div class="hero-links">
-                <a href="https://scholar.google.com/citations?user=ryZHu90AAAAJ&hl=en">Google Scholar</a>
-                <a href="mailto:jungtaeklee@dongguk.edu">Email</a>
-                <a href="#publications">Publications</a>
-            </div>
-            </div>
-        </div>
+<div class="hero" role="img" aria-label="인상주의풍으로 그린 한강 다리"></div>
+<header class="plate">
+    <h1><span>Jungtaek Lee</span> <span class="kname" lang="ko">이정택</span></h1>
+    <div class="who">
+        <p>Associate Professor, Department of Economics<br>Dongguk University, Seoul<br><span class="field">Applied Microeconomics &middot; Health &amp; Labor Economics</span></p>
+        <p lang="ko">동국대학교 경제학과<br>부교수<br><span class="field">응용미시 &middot; 보건경제 &middot; 노동경제</span></p>
+    </div>
+    <div class="hero-links">
+        <a href="https://scholar.google.com/citations?user=ryZHu90AAAAJ&hl=en">Google Scholar</a>
+        <a href="mailto:jungtaeklee@dongguk.edu">Email</a>
+        <a href="#publications">Publications</a>
     </div>
 </header>
 
@@ -86,6 +80,8 @@
     </div>
 </section>
 
+<div class="noon" role="img" aria-label="한낮의 강과 다리"></div>
+
 <!-- Issue analysis -->
 <section id="issues" lang="ko">
     <h2>최근 이슈분석</h2>
@@ -108,7 +104,8 @@
     <div class="pub-category">
         <h3>Peer-Reviewed Journals (SSCI/SCI/Scopus) <span>10 papers</span></h3>
 
-        <div class="pub-item">
+        <div class="pub-item picked">
+            <button type="button" class="pick" lang="ko" data-for="basic_pension_isolation-n">기초연금 받은 노인, 외로움·우울 덜었다</button>
             <div class="pub-title">Does the Basic Pension Reduce Social Isolation Among Older Adults? Empirical Evidence from South Korea&ensp;<span class="tr" lang="ko">기초연금은 노인의 사회적 고립을 줄이는가? 한국의 실증 근거</span></div>
             <div class="pub-authors"><span class="me">Jungtaek Lee</span></div>
             <div class="pub-journal">Economics &amp; Human Biology, 2026, Vol. 62, 101630 <span class="badge badge-ssci">SSCI</span></div>
@@ -130,7 +127,8 @@
             </div>
         </div>
 
-        <div class="pub-item">
+        <div class="pub-item picked">
+            <button type="button" class="pick" lang="ko" data-for="remote_work_distress-n">코로나 때 재택근무, 심리적 고통 증가와 관련</button>
             <div class="pub-title">Remote Work and Psychological Distress: Evidence from the Understanding America Study Dataset&ensp;<span class="tr" lang="ko">재택근무와 심리적 고통: 미국 성인 패널조사(UAS) 자료를 이용한 분석</span></div>
             <div class="pub-authors">Jaehee Jong and <span class="me">Jungtaek Lee</span></div>
             <div class="pub-journal">International Journal of Organization Theory &amp; Behavior, 2024, Vol. 27(4), pp. 359&ndash;378 <span class="badge badge-scopus">Scopus</span></div>
@@ -152,7 +150,8 @@
             </div>
         </div>
 
-        <div class="pub-item">
+        <div class="pub-item picked">
+            <button type="button" class="pick" lang="ko" data-for="phi_mers-n">메르스 때 보험 가입자 외래 더 줄였다</button>
             <div class="pub-title">Effects of Private Health Insurance on Healthcare Services During the MERS Pandemic: Evidence from Korea&ensp;<span class="tr" lang="ko">메르스 유행기 민간의료보험이 의료서비스 이용에 미친 영향: 한국의 실증 근거</span></div>
             <div class="pub-authors"><span class="me">Jungtaek Lee</span></div>
             <div class="pub-journal">Heliyon, 2023, Vol. 9(12), e22241 <span class="badge badge-sci">SCI</span></div>
@@ -223,7 +222,8 @@
     <div class="pub-category">
         <h3 lang="ko">국내 학술지 (KCI) <span>9편</span></h3>
 
-        <div class="pub-item">
+        <div class="pub-item picked">
+            <button type="button" class="pick" lang="ko" data-for="bullying_college_aspirations-n">괴롭힘 겪은 다문화 청소년, 대학 진학 희망 낮아</button>
             <div class="pub-title ko" lang="ko">다문화 청소년의 집단 괴롭힘 경험이 대학 진학 희망에 미치는 영향: 국가정체성을 이용한 도구변수 추정 분석</div>
             <div class="pub-authors" lang="ko">박세황 · <span class="me">이정택</span></div>
             <div class="pub-journal" lang="ko">한국사회, 2026, 27(2), 171–212쪽 <span class="badge badge-kci">KCI</span></div>
@@ -300,7 +300,8 @@
             </div>
         </div>
 
-        <div class="pub-item">
+        <div class="pub-item picked">
+            <button type="button" class="pick" lang="ko" data-for="living_arrangements_cognitive-n">홀로 사는 노인, 인지기능 더 빨리 떨어져</button>
             <div class="pub-title ko" lang="ko">가구형태와 인지기능: 고령자 1인 가구와 시간의 상호작용 효과를 중심으로</div>
             <div class="pub-authors" lang="ko">김주연 · <span class="me">이정택</span></div>
             <div class="pub-journal" lang="ko">조사연구, 2018, 19(1), 97–127쪽 <span class="badge badge-kci">KCI</span></div>
@@ -645,6 +646,7 @@ document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>{
   const open=b.getAttribute('aria-expanded')==='true';
   b.parentElement.querySelectorAll('.tab').forEach(t=>{const on=t===b&&!open;t.setAttribute('aria-expanded',on);document.getElementById(t.getAttribute('aria-controls')).hidden=!on});
 }));
+document.querySelectorAll('.pick').forEach(b=>b.addEventListener('click',()=>document.querySelector('[aria-controls="'+b.dataset.for+'"]').click()));
 document.querySelectorAll('button.copy').forEach(b=>b.addEventListener('click',()=>{
   const t=[...b.previousElementSibling.children].map(x=>x.textContent).join('\n\n');
   navigator.clipboard.writeText(t).then(()=>{b.textContent='복사했습니다';setTimeout(()=>b.textContent='기사 복사',1500)});

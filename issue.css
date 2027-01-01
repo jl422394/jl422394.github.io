@@ -1,7 +1,7 @@
-:root{--ink:#1f2a44;--text:#353d52;--soft:#6c7488;--line:#d9dce6;--paper:#f8f6f1;--water:#4f6f8f;--sage:#7d958a;--lilac:#8d84a8}
+:root{--ink:#1f2a44;--text:#353d52;--soft:#596478;--line:#d3dbe3;--paper:#f4f7f9;--water:#35597c;--sage:#7d958a;--lilac:#8d84a8}
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:'Noto Serif KR',serif;color:var(--text);background:var(--paper);line-height:1.9;font-size:16px;word-break:keep-all}
-.band{height:190px;background:url(monet_seoul.jpg) center 30%/cover}
+.band{height:190px;background:url(noon.jpg) center 60%/cover}
 main{max-width:720px;margin:auto;padding:28px 22px 70px}
 a{color:var(--water);text-underline-offset:3px}
 .back{font-size:.85rem;display:flex;justify-content:space-between;gap:12px;margin-bottom:34px}
