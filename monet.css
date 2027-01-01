@@ -150,3 +150,30 @@ footer{background:#16302f;color:#9db3ab}
 .pick:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px}
 .picked{padding:30px 0 28px}.picked .pub-title{font-size:1.14rem}.picked .pub-title.ko{font-size:1rem}
 @media(max-width:800px){.pub-category:has(h3[lang=ko])::before{margin-left:-50vw}.pick{font-size:1.22rem}}
+
+/* 읽기 우선: 무늬는 여백에만, 글 뒤는 비운다 */
+:root{--soft:#4b566b}
+#publications{position:relative}
+#publications::before{content:'';position:absolute;z-index:0;top:0;bottom:900px;left:calc(50% - 300px);right:calc(50% - 560px);background:rgb(247,251,251);opacity:.93;-webkit-mask:linear-gradient(90deg,transparent,#000 44px,#000 calc(100% - 44px),transparent);mask:linear-gradient(90deg,transparent,#000 44px,#000 calc(100% - 44px),transparent)}
+#publications>*{position:relative;z-index:1}#publications>h2{position:sticky}
+.pub-category:has(h3[lang=ko])::before{-webkit-mask:linear-gradient(90deg,#000 24%,transparent 32%,transparent 86%,#000 92%);mask:linear-gradient(90deg,#000 24%,transparent 32%,transparent 86%,#000 92%)}
+.pub-authors,.pub-journal,.pub-summary{font-size:.93rem}.pub-title .tr{font-size:1rem}.pub-title.ko{font-size:1.14rem}.picked .pub-title.ko{font-size:1.04rem}
+.kiri-item,.service-item{font-size:.94rem}.detail{font-size:.92rem}.period{font-size:.86rem}.badge{font-size:.76rem}
+.pub-category h3{scroll-margin-top:84px}
+#publications>.jump{position:relative;top:auto;z-index:1;width:auto;background:none;backdrop-filter:none;border:0;display:flex;flex-wrap:wrap;gap:8px 28px;margin:4px 0 34px;font-family:'Noto Serif KR',serif;font-size:.95rem}
+.jump a{color:var(--ink);text-decoration:none;border-bottom:1px solid #8fb3c6;padding-bottom:2px}.jump a:hover{color:#0f6590;border-color:#0f6590}.jump b{font-weight:600;color:#0f6590}
+/* 누르는 것: 밑줄이 펼쳐져 글의 윗선이 된다 */
+.more{position:relative;font-size:.95rem}
+.tab,.more .slides{color:#0f6590;padding:4px 0 7px;margin-right:24px;text-decoration:none;background:linear-gradient(#8fb3c6,#8fb3c6) 0 calc(100% - 1px)/100% 1px no-repeat}
+.tab::after,.tab[aria-expanded=true]::after{content:none}.more .slides::after{content:' ↗';font-size:.8em}
+.tab:hover,.more .slides:hover{color:var(--ink);background-image:linear-gradient(#0f6590,#0f6590)}
+.more .line{position:absolute;height:2px;background:#0f6590;opacity:0;transition:left .28s ease-out,width .28s ease-out,opacity .2s .1s}
+.more .line.on{opacity:1;transition:left .28s ease-out,width .28s ease-out}
+.more .panel,.more .panel.news{margin-top:0;border-left:0;overflow:hidden;background:#fff;padding:24px 28px 26px}
+.panel dl,.panel .text{max-width:640px;font-size:1rem;line-height:1.85}.panel dt{font-size:.88rem;color:#0f6590;margin-top:14px}.panel dt:first-child{margin-top:0}.panel .src{font-size:.84rem}
+button.copy{font-size:.86rem;padding:5px 16px}
+.tab:focus-visible,.pick:focus-visible,a:focus-visible{outline:2px solid #0f6590;outline-offset:3px}
+@view-transition{navigation:auto}
+@media(max-width:800px){#publications::before{left:0;right:0;-webkit-mask:none;mask:none}.pub-category:has(h3[lang=ko])::before{display:none}.more .panel,.more .panel.news{padding:18px}}
+@media(prefers-reduced-motion:reduce){@view-transition{navigation:none}.more .line{transition:none}html{scroll-behavior:auto}}
+@media(max-width:800px){#publications>h2{position:relative;top:0}.pub-category h3 span{white-space:nowrap}}

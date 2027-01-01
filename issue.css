@@ -29,3 +29,12 @@ button:hover,.btn:hover{background:var(--water);color:#fff}
 ol,ul.plain{padding-left:20px}.refs{font-size:.78rem;color:var(--soft);overflow-wrap:anywhere}
 @media(max-width:600px){h1{font-size:1.55rem}.calc .grid{grid-template-columns:1fr}.band{height:130px}}
 @media print{.band,.back,button,.btn{display:none}body{background:#fff;font-size:11pt}figure,.kit{break-inside:avoid;padding:8px 0}}
+
+/* 이어짐: 첫 화면의 이슈 제목이 이 쪽 제목으로 옮겨 온다 */
+@view-transition{navigation:auto}
+.band{height:230px;background:linear-gradient(rgba(244,247,249,0) 45%,var(--paper)),url(noon.jpg) center 45%/cover}
+details{padding:16px 0}summary{list-style:none;position:relative;padding-right:30px;font-size:1.05rem}summary::-webkit-details-marker{display:none}
+summary::after{content:'';position:absolute;right:6px;top:.7em;width:8px;height:8px;border:solid var(--water);border-width:0 2px 2px 0;transform:rotate(45deg);transition:transform .2s}details[open] summary::after{transform:translateY(4px) rotate(225deg)}
+summary:hover{color:var(--water)}details[open]{border-bottom-color:var(--water)}
+@media print{.band{display:none}}
+@media(prefers-reduced-motion:reduce){@view-transition{navigation:none}}
