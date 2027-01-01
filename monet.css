@@ -251,6 +251,11 @@ button.copy{font-size:.86rem;padding:5px 16px}
 #publications{padding-bottom:70px}
 @media(max-width:800px){.desk{margin-top:52px}}
 
+/* 연구 지도 위: 서울 전경 */
+.city{height:min(43.6vw,720px);margin-top:-2px;background:linear-gradient(0deg,rgb(219,230,222),rgba(219,230,222,.7) 30%,rgba(219,230,222,0)) bottom/100% 22% no-repeat,linear-gradient(180deg,rgb(219,230,222),rgba(219,230,222,.7) 30%,rgba(219,230,222,0)) top/100% 26% no-repeat,url(seoul_monet2.jpg) center 60%/cover}
+.city+.map.photo-divider{margin-top:-2px;padding-top:36px}
+@media(max-width:800px){.city{height:300px;background-position:bottom,top,88% 60%}}
+
 /* 질문 남기기, Contact 국문 병기 */
 .askp{margin-top:18px;font-size:.95rem}.askp a{color:#0f6590;text-decoration:none;border-bottom:1px solid #8fb3c6;padding-bottom:2px}.askp a:hover{border-color:#0f6590}
 .contact-section h2 span{font-family:'Noto Serif KR',serif;font-size:.5em;margin-left:10px;color:#c5d4ce}.contact-card .label span{margin-left:6px}.kaddr{display:block;margin-top:8px;color:#c5d4ce}
