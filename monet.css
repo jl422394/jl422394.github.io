@@ -246,11 +246,10 @@ button.copy{font-size:.86rem;padding:5px 16px}
 #publications{margin-top:-2px}
 
 /* 진행 중인 연구 위 삽화 */
-.desk{display:block;width:100%;height:auto;margin:72px 0 0}.desk+h3{margin-top:36px}
-@media(min-width:1130px){.desk{width:calc(100% + 260px);max-width:none;margin-left:-260px}}
+.desk{display:block;width:100vw;max-width:none;height:min(47.5vw,760px);object-fit:cover;object-position:50% 46%;margin:56px 0 0 calc(-260px - max(24px,50vw - 516px));-webkit-mask:linear-gradient(transparent,#000 13%,#000 88%,transparent);mask:linear-gradient(transparent,#000 13%,#000 88%,transparent)}.desk+h3{margin-top:36px}
 .map.photo-divider{margin-top:0}
 #publications{padding-bottom:70px}
-@media(max-width:800px){.desk{margin-top:52px}}
+@media(max-width:800px){.desk{margin:40px 0 0 -24px;height:300px;object-position:72% 50%}}
 
 /* 연구 지도 위: 서울 전경 */
 .city{height:min(43.6vw,720px);margin-top:-2px;background:linear-gradient(0deg,rgb(219,230,222),rgba(219,230,222,.7) 30%,rgba(219,230,222,0)) bottom/100% 22% no-repeat,linear-gradient(180deg,rgb(219,230,222),rgba(219,230,222,.7) 30%,rgba(219,230,222,0)) top/100% 26% no-repeat,url(seoul_monet2.jpg) center 60%/cover}
