@@ -238,8 +238,9 @@ button.copy{font-size:.86rem;padding:5px 16px}
 @media(max-width:800px){.mg.mh{display:none}.photo-divider.map{padding-bottom:230px;background:linear-gradient(rgb(219,230,222),rgb(230,238,233) 240px,rgb(230,238,233) calc(100% - 190px),rgb(46,80,80))}}
 
 /* 대문 아래: 늦은 오후의 바닷가 언덕 */
-.noon{height:min(46vw,660px);background:linear-gradient(0deg,rgb(240,248,250),rgba(240,248,250,.7) 30%,rgba(240,248,250,0)) bottom/100% 22% no-repeat,linear-gradient(180deg,rgb(238,244,248),rgba(238,244,248,.72) 30%,rgba(238,244,248,0)) top/100% 34% no-repeat,url(coast.jpg) center 60%/cover}
-.noon:has(+#issues){background:linear-gradient(0deg,rgb(47,78,88),rgba(47,78,88,0)) bottom/100% 24% no-repeat,linear-gradient(180deg,rgb(238,244,248),rgba(238,244,248,.72) 30%,rgba(238,244,248,0)) top/100% 34% no-repeat,url(coast.jpg) center 60%/cover}
+.noon{height:min(46vw,660px);background:linear-gradient(0deg,rgb(240,248,250),rgba(240,248,250,.7) 30%,rgba(240,248,250,0)) bottom/100% 22% no-repeat,linear-gradient(180deg,rgb(238,244,248),rgba(238,244,248,.72) 30%,rgba(238,244,248,0)) top/100% 34% no-repeat,url(coast.jpg?v=2) center 60%/cover}
+.noon:has(+#issues){background:linear-gradient(0deg,rgb(47,78,88),rgba(47,78,88,0)) bottom/100% 24% no-repeat,linear-gradient(180deg,rgb(238,244,248),rgba(238,244,248,.72) 30%,rgba(238,244,248,0)) top/100% 34% no-repeat,url(coast.jpg?v=2) center 60%/cover}
 #issues{background:linear-gradient(0deg,rgb(240,248,250),rgba(240,248,250,.5) 48%,rgba(240,248,250,0)) bottom/100% 240px no-repeat,rgb(47,78,88)}
 @media(max-width:800px){.noon,.noon:has(+#issues){height:300px;background-position:bottom,top,68% 60%}}
 .noon+#publications,#publications{border-top:0}
+#publications{margin-top:-2px}
