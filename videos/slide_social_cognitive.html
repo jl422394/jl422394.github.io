@@ -463,7 +463,7 @@
     <!-- Slide 2: Research Question -->
     <div class="slide slide-question" data-index="1">
         <div class="section-label">Research Question</div>
-        <h2>사회적 교류의 감소가 노인의<br>인지기능 저하를 유발하는가?</h2>
+        <h2>사회적 교류의 감소가 노인의<br>인지기능을 낮추는가?</h2>
         <div class="question-cards">
             <div class="q-card">
                 <div class="q-icon">&#x1F9E0;</div>
@@ -486,12 +486,12 @@
             <div class="tv-item">
                 <div class="tv-year">COVID-19 이전</div>
                 <div class="tv-label">정상적 사회활동</div>
-                <div class="tv-desc">가족 및 친구와의 정기적 만남</div>
+                <div class="tv-desc">월평균 만남 5.54회</div>
             </div>
             <div class="tv-item">
                 <div class="tv-year">2020</div>
                 <div class="tv-label">사회적 거리두기</div>
-                <div class="tv-desc">대면 교류의 급격한 감소</div>
+                <div class="tv-desc">월평균 만남 4.54회</div>
             </div>
             <div class="tv-item">
                 <div class="tv-year">연구 시점</div>
@@ -501,7 +501,7 @@
         </div>
         <div class="bg-point">
             <strong>핵심 배경:</strong> 기존 연구에서 사회적 교류와 인지기능의 상관관계는 보고되었으나, 내생성 문제로 인과관계 규명이 어려웠습니다.<br>
-            본 연구는 COVID-19라는 <strong>외생적 충격(exogenous shock)</strong>을 도구변수로 활용하여 인과적 효과를 식별합니다.
+            본 연구는 COVID-19라는 <strong>외생적 충격(exogenous shock)</strong>을 도구변수로 활용하여 만남 빈도의 효과를 추정합니다.
         </div>
     </div>
 
@@ -513,27 +513,27 @@
             <div class="method-box">
                 <h4>Data</h4>
                 <p>
-                    <span class="highlight">한국고령자패널조사 (KLoSA)</span><br>
-                    한국 고령자를 대상으로 한 종단 패널 데이터를 활용하여 COVID-19 전후 인지기능 변화를 추적
+                    <span class="highlight">고령화연구패널조사(KLoSA)</span><br>
+                    2016&ndash;2020년, 서울&middot;경기&middot;대구&middot;경북 거주자 2,792명
                 </p>
             </div>
             <div class="method-box">
                 <h4>Instrumental Variable</h4>
                 <p>
-                    <span class="highlight">COVID-19 팬데믹</span>을 사회적 교류 빈도에 대한 도구변수(IV)로 활용하여 내생성 문제를 해결
+                    <span class="highlight">COVID-19 팬데믹</span>을 사회적 교류 빈도에 대한 도구변수(IV)로 활용하여 누락변수와 역인과관계 문제를 완화
                 </p>
             </div>
             <div class="method-box">
                 <h4>Key Variables</h4>
                 <p>
-                    독립변수: <span class="highlight">사회적 만남 빈도</span><br>
-                    종속변수: <span class="highlight">인지기능 점수</span> (K-MMSE 등 표준화된 인지검사 도구 활용)
+                    독립변수: <span class="highlight">친구&middot;친척&middot;이웃과의 월 만남 횟수</span><br>
+                    종속변수: <span class="highlight">인지기능 점수</span>(K-MMSE, 30점 만점)
                 </p>
             </div>
             <div class="method-box">
                 <h4>Identification Strategy</h4>
                 <p>
-                    <span class="highlight">도구변수 회귀분석 (IV Regression)</span>을 통해 사회적 교류가 인지기능에 미치는 인과적 효과를 추정
+                    <span class="highlight">도구변수 회귀분석 (IV Regression)</span>을 확률효과&middot;고정효과 모형으로 각각 추정
                 </p>
             </div>
         </div>
@@ -547,22 +547,22 @@
             <div class="finding-item">
                 <div class="finding-num">1</div>
                 <div class="finding-text">
-                    <h4>COVID-19로 인한 사회적 교류 감소 확인</h4>
-                    <p>팬데믹 기간 동안 한국 고령자의 사회적 만남 빈도가 유의미하게 감소하였으며, 이는 도구변수의 적합성을 뒷받침합니다.</p>
+                    <h4>코로나19 시기 만남 감소</h4>
+                    <p>월평균 만남 횟수가 5.54회에서 2020년 4.54회로 줄었습니다.</p>
                 </div>
             </div>
             <div class="finding-item">
                 <div class="finding-num">2</div>
                 <div class="finding-text">
-                    <h4>사회적 교류 감소가 인지기능 저하를 인과적으로 유발</h4>
-                    <p>IV 회귀분석 결과, 만남 빈도가 1단위 증가하면 인지기능 점수가 0.15~0.50점 향상되는 인과적 효과가 확인되었습니다.</p>
+                    <h4>월 1회 더 만나면 인지기능 0.15점 높음</h4>
+                    <p>확률효과 모형의 추정치입니다(표준오차 0.07). 고정효과 모형에서는 0.50점이지만 표준오차가 0.29로 커 5% 수준에서 유의하지 않습니다.</p>
                 </div>
             </div>
             <div class="finding-item">
                 <div class="finding-num">3</div>
                 <div class="finding-text">
-                    <h4>OLS 추정치와 IV 추정치의 차이</h4>
-                    <p>도구변수를 사용한 추정치가 일반 회귀분석보다 크게 나타나, 기존 연구가 사회적 교류의 효과를 과소추정했을 가능성을 시사합니다.</p>
+                    <h4>해석에 주의할 점</h4>
+                    <p>도구변수 추정치는 코로나19로 만남이 달라진 사람에게 해당합니다. 2020년에는 만남 외의 변화도 있었을 수 있고, 유행 첫해만 분석했습니다.</p>
                 </div>
             </div>
         </div>
@@ -576,17 +576,17 @@
             <div class="impl-card">
                 <div class="impl-icon">&#x1F3E5;</div>
                 <h4>공중보건 정책</h4>
-                <p>감염병 유행 시 사회적 거리두기가 고령자 인지건강에 미치는 부정적 영향을 고려한 정책 설계 필요</p>
+                <p>사회적 거리두기가 고령자의 고립과 인지기능 저하 위험을 높였을 수 있음을 고려할 필요</p>
             </div>
             <div class="impl-card">
                 <div class="impl-icon">&#x1F91D;</div>
                 <h4>사회적 교류 지원</h4>
-                <p>고령자의 사회적 만남 빈도를 유지할 수 있는 프로그램이 인지기능 보호에 효과적임을 입증</p>
+                <p>정부와 지역사회가 고령자의 교류를 이어 갈 방법을 마련할 필요</p>
             </div>
             <div class="impl-card">
                 <div class="impl-icon">&#x1F4CA;</div>
                 <h4>방법론적 기여</h4>
-                <p>COVID-19를 자연실험으로 활용한 도구변수 전략을 통해 인과관계 규명의 새로운 접근법을 제시</p>
+                <p>코로나19 시기를 도구변수로 활용해 만남과 인지기능의 관계를 추정</p>
             </div>
         </div>
     </div>
